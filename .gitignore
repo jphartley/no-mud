@@ -1,0 +1,24 @@
+# OS / Editor
+.DS_Store
+**/.DS_Store
+.vscode/
+.idea/
+
+# Node / Web / Vite (upcoming Slices 0-4)
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Environment / secrets
+.env
+.env.*
+
+# Internal reference PDF (not part of the Sanskrit repo)
+openspec/Intent & Specification Runbook for Spec Driven Development.pdf

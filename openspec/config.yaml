@@ -1,0 +1,77 @@
+schema: spec-driven
+
+# Project context — guides OpenSpec artifacts without needing to repeat it per change.
+context: |
+  This repository builds an offline-first Devanagari-for-Sanskrit learning app
+  targeting beginners (Zero-to-Reading MVP).
+  - Umbrella Intent (living delivery map & end state): umbrella-intent.md
+  - Shared Technical Strategy (stack, data layout, constraints): technical-strategy.md
+  - Domain research & learning-science principles: kb/README.md and kb/science/tool-design-brief.md
+  - Communication preference: explain Sanskrit terms and non-tech abbreviations
+    inline in plain English (in brackets) in all prose and artifacts.
+
+# Standing rules per OpenSpec artifact (adapted from the Intent & Specification Runbook).
+rules:
+  proposal:
+    - |
+      In Why, state the current problem and expected outcome in concrete,
+      observable terms. Avoid implementation details. If the expected outcome
+      is unclear, ask before drafting the proposal.
+    - |
+      If a change may affect security, privacy, compliance, data integrity,
+      revenue, or availability, and its risk level is unclear, ask whether it
+      should be treated as high risk before drafting the proposal.
+    - |
+      For a high-risk change, describe the potential harm, who or what could
+      be affected, the expected safe outcome, and the important scope
+      boundaries. Put this information in Why and Impact.
+    - |
+      When a change is a delivery slice within a larger initiative, read
+      umbrella-intent.md and technical-strategy.md before drafting the
+      proposal. If the source material is unavailable, ask for it rather than
+      making assumptions. Link to umbrella-intent.md, explain how the slice
+      contributes to the overall expected outcome, identify any shared
+      constraints that apply, and keep the scope limited to this slice.
+      Classify the slice as low or high risk based on what it changes. If the
+      risk level is unclear, ask rather than making an assumption.
+  specs:
+    - |
+      For a high-risk change, define the safe behaviour and relevant
+      constraints that must hold. Cover material failure and misuse cases,
+      required behaviour when something goes wrong, important invariants,
+      and compatibility requirements where relevant.
+    - |
+      Express requirements as observable behaviour and testable scenarios. Do
+      not add implementation details or invent scenarios for risks that are
+      not material to the change.
+    - |
+      For a delivery slice within a larger initiative, specify only the
+      behaviour delivered or changed by this slice. Do not add requirements
+      for future delivery slices. Express any shared constraints that apply to
+      the slice as testable requirements and scenarios.
+  design:
+    - |
+      Always create design.md for a high-risk change, even when the
+      implementation is small.
+    - |
+      For a high-risk change, use Risks / Trade-offs to explain what could go
+      wrong, the harm it could cause, how the design prevents or limits that
+      harm, how failures will be detected, how the change can be rolled back
+      or recovered, and what important risk remains. Add a Security Analysis
+      subsection when security is relevant.
+    - |
+      When a delivery slice references technical-strategy.md, read it before
+      drafting design.md and link to it from design.md. Follow the relevant
+      shared decisions and keep design.md focused on decisions needed for this
+      slice. Surface any conflict or important ambiguity instead of making an
+      assumption.
+  tasks:
+    - |
+      For a high-risk change, include tasks to implement and verify the risk
+      controls, failure detection, and rollback or recovery approach described
+      in design.md.
+    - |
+      For a delivery slice within a larger initiative, include tasks to verify
+      the shared constraints that apply to the slice. Keep the tasks scoped to
+      this slice rather than adding work for the overall initiative or future
+      slices.

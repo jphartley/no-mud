@@ -22,7 +22,7 @@ A complete beginner with no prior knowledge of Devanagari or Sanskrit can open a
 
 - **Hear and distinguish** every sound of the 49-letter Sanskrit *varṇamālā* (alphabet) with trustworthy, traditional Sanskrit pronunciation.
 - **Actively recall and decode** all base letters, attached vowel marks (*mātrās*), special Sanskrit marks, visually confusable letter pairs, and the **top ~100–150 Sanskrit *conjuncts*** (fused consonant clusters) ranked by real corpus frequency — set in traditional Sanskrit typography.
-- **Read real Sanskrit aloud** — progressing from ~20 recognizable starter words in Slice 1, to ~100+ words in Slice 2, to short two-line proverbs (*subhāṣitas* [well-spoken sayings]), *StoryWeaver* Level 1 Sanskrit stories, and opening verses of the *Bhagavad Gītā* (the classical Sanskrit poem) with Romanized spelling hints (`IAST` [International Alphabet of Sanskrit Transliteration]) faded out to hint-on-tap or fully off.
+- **Read real Sanskrit aloud** — progressing from ~20 recognizable starter words in Slice 2, to ~100+ words in Slice 4, to short two-line proverbs (*subhāṣitas* [well-spoken sayings]), *StoryWeaver* Level 1 Sanskrit stories, and opening verses of the *Bhagavad Gītā* (the classical Sanskrit poem) with Romanized spelling hints (`IAST` [International Alphabet of Sanskrit Transliteration]) faded out to hint-on-tap or fully off.
 - **See honest, outcome-based progress** (e.g., *"You can now decode 82% of the syllables in Bhagavad Gītā Chapter 1"*) rather than arbitrary XP points, and **export their data** freely to `Anki` (the open-source flashcard app) or JSON.
 
 ---
@@ -32,7 +32,7 @@ A complete beginner with no prior knowledge of Devanagari or Sanskrit can open a
 Build an offline-first Devanagari-for-Sanskrit learning application (iterating fast in the web browser and packaging for the iOS App Store via Capacitor once the core learning loop is proven) grounded in six pillars:
 
 1. **Brief explicit instruction before drilling** — teach the scientific mouth-position sound grid (*sthāna* [place of articulation] and *vargas* [consonant rows]), the built-in `"a"` vowel, vowel marks (*mātrās*), and consonant-fusion rules clearly up front before testing.
-2. **Print-to-sound phonics with trustworthy Sanskrit audio** — wire symbols directly to accurate Sanskrit sound from Slice 1 onward, pairing every taught symbol and word with verified audio.
+2. **Print-to-sound phonics with trustworthy Sanskrit audio** — wire symbols directly to accurate Sanskrit sound from the first lessons onward, pairing every taught symbol and word with verified audio.
 3. **Active retrieval + smart review (`FSRS`)** — require recall/production before revealing answers, scheduled by `FSRS` (Free Spaced Repetition Scheduler, an open-source memory algorithm) with daily new-item caps to prevent review overload.
 4. **Targeted interleaving for visual look-alikes** — deliberately mix confusable pairs (e.g., `घ`/`ध`, `भ`/`म`, `प`/`ष`, `द्य`/`द्ध`/`द्व`) once both are learned, rather than randomly shuffling unrelated letters.
 5. **Classical Sanskrit typography as a first-class feature** — evaluate candidate open-source Sanskrit fonts visually before locking them in, render traditional stacked *conjuncts* (fused consonant clusters), and offer a font-style comparison toggle (traditional Sanskrit vs. modern Hindi-style forms).
@@ -54,7 +54,7 @@ Build an offline-first Devanagari-for-Sanskrit learning application (iterating f
 - Interactive on-screen handwriting / stroke-tracing canvas (static Wikimedia stroke-order animations may come post-MVP; interactive grading is deferred).
 - Sanskrit grammar lessons, vocabulary translation drills, or morphological/sandhi parsing (MVP strictly targets **script-to-sound decoding**; grammar and tap-to-analyze reading belong to a future initiative).
 - User accounts, cloud sync, social leaderboards, hearts/energy paywalls, or guilt-based notifications.
-- App Store / Xcode packaging during Slices 0–4 (deferred to a dedicated post-MVP iOS packaging slice once the web/mobile-Safari experience is proven).
+- App Store / Xcode packaging during Slices 0–6 (deferred to a dedicated post-MVP iOS packaging slice once the web/mobile-Safari experience is proven).
 
 ---
 
@@ -73,26 +73,33 @@ As each delivery slice is implemented, verified, and archived, it will create or
 
 ## 6. Living Delivery Map
 
-This map is a living plan, not waterfall. Upcoming slices (0 and 1) are defined in detail; later slices (2–4) remain intentionally flexible and will adapt as we learn. Every slice maps 1-to-1 to a single OpenSpec change small enough to implement, verify, and archive cleanly.
+This map is a living plan, not waterfall. Upcoming slices (1–3) are defined in detail; later slices (4–6) remain intentionally flexible and will adapt as we learn. Every slice maps 1-to-1 to a single OpenSpec change small enough to implement, verify, and archive cleanly.
 
 | Delivery Slice | Contribution to End State | OpenSpec Change | Dependencies | Risk | Status |
 |---|---|---|---|---|---|
 | **Slice 0: Font Specimen Lab & Audio Strategy Spike** | Retires the typography risk up front (Safari/CoreText, Firefox, Chrome, and iPhone Safari) and records the audio coverage gap: both pipelines stay, and several isolated letters have no clip. | `openspec/changes/archive/2026-11-29-font-and-audio-spike` | None | Low | Done |
-| **Slice 1: Starter Script Trainer (First Usable App)** | Delivers the core offline app shell, explicit mini-lessons for starter vowels, vowel marks (*mātrās*), and first consonants, real Sanskrit audio, `FSRS` (Free Spaced Repetition Scheduler) active-recall loop, light progression, and immediate decoding of ~20 real Sanskrit words. | `starter-script-trainer` *(not yet created)* | Slice 0 | Low | Next |
-| **Slice 2: Full *Varṇamālā* (Alphabet) & Confusable Pairs** | Completes all 49 base letters organized by mouth position (*sthāna* / *vargas*), adds Sanskrit-specific marks (*anusvāra* [nasal dot], *visarga* [breath mark], *virāma* [vowel-killer slash], *avagraha* [elision mark]), targeted interleaving for visual look-alikes, learner skip/input controls, and ~100+ real words. | `full-varnamala-and-confusables` *(not yet created)* | Slice 1 | Low | Planned (flexible) |
-| **Slice 3: Frequency-Ranked *Conjuncts* (Fused Clusters)** | Tackles the main Sanskrit reading bottleneck with explicit cluster-fusion rules, the top ~100–150 Sanskrit *conjuncts* ranked by corpus frequency, confusable-cluster interleaving, and a traditional-vs.-modern font comparison toggle. | `sanskrit-conjuncts-by-frequency` *(not yet created)* | Slice 2 | Low | Planned (flexible) |
-| **Slice 4: Real-Text Reading Bridge, Coverage & Export** | Bridges into connected reading (*subhāṣitas* [proverbs], *StoryWeaver* Level 1, *Bhagavad Gītā* verses) with fading `IAST` (accented Romanized spelling) hints, honest *"percentage of text decodable"* progress, and `Anki` (open-source flashcard app) / CSV / JSON export. | `reading-bridge-and-export` *(not yet created)* | Slice 3 | Low | Planned (flexible) |
+| **Slice 1: Starter Audio & Offline PWA** | Retires the isolated-letter Sanskrit audio risk up front (App-Store-safe offline `.mp3` clips for every starter vowel, *mātrā* [attached vowel mark] syllable, consonant, and ~20 starter words, verified by ear) and adds Service Worker offline caching so the app works with the network off on desktop and iPhone Safari. | `starter-audio-and-offline-pwa` *(not yet created)* | Slice 0 | Low | Next |
+| **Slice 2: Starter App & Explicit Mini-Lessons** | Delivers the first usable app shell (keeping the Slice 0 lab accessible on a secondary route), decoupled `content/` starter curriculum, explicit mini-lessons for starter vowels, inherent `-a`, *mātrās* (attached vowel marks), and first consonants, and guided decoding of ~20 real Sanskrit words. | `starter-script-lessons` *(not yet created)* | Slice 1 | Low | Planned |
+| **Slice 3: Active Recall, `FSRS` & Light Progression** | Turns the starter lessons into a daily study habit with bidirectional active-recall drills (desktop typing + mobile tap ergonomics), `FSRS` (Free Spaced Repetition Scheduler) via `ts-fsrs`, IndexedDB local persistence, daily new-item caps, and light non-punitive progression. | `active-recall-and-fsrs` *(not yet created)* | Slice 2 | Low | Planned |
+| **Slice 4: Full *Varṇamālā* (Alphabet) & Confusable Pairs** | Completes all 49 base letters organized by mouth position (*sthāna* / *vargas*) with full audio coverage, adds Sanskrit-specific marks (*anusvāra* [nasal dot], *visarga* [breath mark], *virāma* [vowel-killer slash], *avagraha* [elision mark]), targeted interleaving for visual look-alikes, learner skip/input controls, and ~100+ real words. | `full-varnamala-and-confusables` *(not yet created)* | Slice 3 | Low | Planned (flexible) |
+| **Slice 5: Frequency-Ranked *Conjuncts* (Fused Clusters)** | Tackles the main Sanskrit reading bottleneck with explicit cluster-fusion rules, the top ~100–150 Sanskrit *conjuncts* ranked by corpus frequency, confusable-cluster interleaving, and a traditional-vs.-modern font comparison toggle. | `sanskrit-conjuncts-by-frequency` *(not yet created)* | Slice 4 | Low | Planned (flexible) |
+| **Slice 6: Real-Text Reading Bridge, Coverage & Export** | Bridges into connected reading (*subhāṣitas* [proverbs], *StoryWeaver* Level 1, *Bhagavad Gītā* verses) with fading `IAST` (accented Romanized spelling) hints, honest *"percentage of text decodable"* progress, and `Anki` (open-source flashcard app) / CSV / JSON export. | `reading-bridge-and-export` *(not yet created)* | Slice 5 | Low | Planned (flexible) |
 
-### Slice 0 & Slice 1 Detail (Upcoming)
+### Slice 0–3 Detail
 
-- **Slice 0 (`font-and-audio-spike`):**
-  1. Build a standalone interactive **Font Specimen Lab** comparing `Tiro Devanagari Sanskrit` (+ `Tiro Devanagari Hindi`), `Shobhika`, `Sahitya`, and `Noto Serif Devanagari` at hero card size (64–96px), stacked *conjuncts* (`क्त`, `द्व`, `द्य`, `द्ध`, `ह्म`, `ङ्क`, `ष्ट्र`, `त्त`, `श्च`), Devanagari + `IAST` (accented Romanized spelling) pairings, and real *Bhagavad Gītā* passages in light and dark palettes.
-  2. Test in **Safari** (Apple CoreText — matches iOS rendering) and Chrome; record the chosen font system in [`technical-strategy.md`](./technical-strategy.md).
-  3. Evaluate and select a verified, openly licensed Sanskrit audio source (testing open recordings, `Vāgdhenu` [open-source Sanskrit speech synthesis], or curated recordings — explicitly verifying commonly mispronounced phonemes `ऋ`, `ऌ`, `ङ`, `ज्ञ`, and *visarga* `ः`), and record the decision in [`technical-strategy.md`](./technical-strategy.md).
-- **Slice 1 (`starter-script-trainer`):**
-  1. Offline-first React + TypeScript + Vite web app / PWA (Progressive Web App) with IndexedDB persistence and the decoupled `content/` data layout.
-  2. Curated starter curriculum (core vowels, attached vowel marks [*mātrās*], and starter consonants chosen to unlock ~20 recognizable real Sanskrit words such as *kamala* [lotus], *deva* [god], *veda* [knowledge], *vana* [forest], *yoga*).
-  3. Audio playback, active-recall drills (visual -> sound + audio -> symbol), `FSRS` (Free Spaced Repetition Scheduler) via `ts-fsrs`, and light, joyful progression.
+- **Slice 0 (`font-and-audio-spike`) — Done:**
+  1. Built a standalone interactive **Font Specimen Lab** comparing `Tiro Devanagari Sanskrit` (+ `Tiro Devanagari Hindi`), `Shobhika`, `Sahitya`, and `Noto Serif Devanagari` across hero cards, stacked *conjuncts*, confusable pairs, and *Bhagavad Gītā* passages in light and dark palettes.
+  2. Verified in Firefox, macOS Safari (CoreText), Chrome, and iPhone Safari; locked `Tiro Devanagari Sanskrit` + `Gentium Plus` + Warm Palm-Leaf Ivory / Calm Night Ink in [`technical-strategy.md`](./technical-strategy.md).
+  3. Audited `Vāgdhenu` (Apache-2.0) and open Wikimedia human recordings against a 12-item phonetic litmus set, identifying the isolated-letter silence gap (`अ` *a*, `ॠ` *ṝ*, `ऌ` *ḷ*, `ङ` *ṅa*).
+- **Slice 1 (`starter-audio-and-offline-pwa`) — Next:**
+  1. Select and generate App-Store-safe offline `.mp3` audio covering every symbol and ~20 real words needed for the starter curriculum (solving the isolated-letter silence gap such as `अ` *a*), with manifest provenance and ear-check auditioning.
+  2. Add a `PWA` (Progressive Web App) Service Worker and web app manifest so fonts, manifests, and audio clips cache cleanly and play offline on desktop and iPhone Safari ("Add to Home Screen").
+- **Slice 2 (`starter-script-lessons`):**
+  1. Real app shell on `/` (keeping the Slice 0 Font/Audio lab tucked behind a secondary route) and the decoupled `content/curriculum/` + `content/texts/` JSON layout.
+  2. Curated starter curriculum with explicit mini-lessons (core vowels, inherent `-a`, attached vowel marks [*mātrās*], and starter consonants) unlocking ~20 recognizable, zero-*conjunct* (no fused clusters) Sanskrit words such as *kamala* (lotus), *deva* (god), *veda* (knowledge), *vana* (forest), and *yoga*.
+- **Slice 3 (`active-recall-and-fsrs`):**
+  1. Bidirectional active-recall drills (visual -> recall/input and audio -> symbol) designed cleanly for both desktop typing and iPhone Safari touch ergonomics.
+  2. `FSRS` (Free Spaced Repetition Scheduler) via `ts-fsrs`, offline IndexedDB persistence, daily new-item caps, and light, encouraging progression ("words unlocked").
 
 ### Post-MVP Horizons (Separate Future Initiatives)
 - **iOS App Store packaging:** Wrap the offline web app with Capacitor, add native haptics/audio polish, and ship via TestFlight / App Store.
@@ -104,10 +111,11 @@ This map is a living plan, not waterfall. Upcoming slices (0 and 1) are defined 
 
 ## 7. Open Questions (Resolved Just-in-Time During Slice Exploration)
 
-1. **Starter-set audio (Slice 1):** Slice 0 kept both voices and did not lock a winner. अ (*a*, the short vowel) is in the starter set and has no clip. How do we get an App-Store-safe Sanskrit sound for every symbol that lesson actually teaches?
-2. **Drill input ergonomics (Slice 1):** How should active recall adapt between desktop typing (e.g., simple ASCII shortcuts like `aa` -> `ā`) and phone tapping?
-3. **Light gamification design (Slice 1):** What specific visual/tactile rewards keep practice fun without drifting into punitive streaks or XP bloat?
-4. **Visual identity (Slice 0/1):** Exact color tokens (warm ink-on-paper light theme + calm dark theme), spacing rhythm, and micro-interactions.
+1. **Starter-set audio (Slice 1):** Slice 0 kept both voices and did not lock a winner. `अ` (*a*, the short vowel) is in the starter set and has no clip. How do we get an App-Store-safe Sanskrit sound for every symbol and starter word that Slice 2 teaches?
+2. **Starter curriculum boundary (Slice 2):** Exactly which starter vowels, *mātrās* (attached vowel marks), and consonants belong in Slice 2 so a beginner unlocks ~20 real, zero-*conjunct* (no fused clusters) Sanskrit words quickly without overload?
+3. **Drill input ergonomics (Slice 3):** How should active recall adapt between desktop typing (e.g., simple ASCII shortcuts like `aa` -> `ā`) and phone tapping?
+4. **Light gamification design (Slice 3):** What specific visual/tactile rewards keep practice fun without drifting into punitive streaks or XP bloat?
+5. **Visual identity (Slice 2):** Spacing rhythm, lesson card layout, and micro-interactions built on the Warm Palm-Leaf Ivory (light) and Calm Night Ink (dark) palettes chosen in Slice 0.
 
 ---
 

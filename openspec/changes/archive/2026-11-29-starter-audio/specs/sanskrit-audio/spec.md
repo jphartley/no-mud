@@ -20,11 +20,15 @@ The system SHALL store pre-rendered or curated local audio clips in a cross-brow
 ## ADDED Requirements
 
 ### Requirement: Complete 48-item offline starter audio pack
-The system SHALL bundle local mono `.mp3` audio clips covering all 48 starter curriculum items—8 core vowels, 13 starter consonants, 7 `क`-series *mātrā* (attached vowel mark) syllables, and 20 familiar zero-*conjunct* (no fused consonant clusters) Sanskrit words—with every item available locally and playable without runtime network access.
+The system SHALL bundle local mono `.mp3` audio clips for the 48 starter curriculum items—8 core vowels, 13 starter consonants, 7 `क`-series *mātrā* (attached vowel mark) syllables, and 20 familiar zero-*conjunct* (no fused consonant clusters) Sanskrit words—playable without runtime network access. Isolated `अ` (*a*) is an explicit gap with no file. Every other item is available locally.
 
 #### Scenario: Every starter item has a local audio clip on disk
 - **WHEN** the starter audio pack is validated
-- **THEN** all 48 starter items—8 vowels (`अ`, `आ`, `इ`, `ई`, `उ`, `ऊ`, `ए`, `ओ`), 13 consonants (`क`, `ग`, `ज`, `त`, `द`, `न`, `प`, `म`, `य`, `र`, `ल`, `व`, `स`), 7 `क`-series *mātrās* (`का`, `कि`, `की`, `कु`, `कू`, `के`, `को`), and 20 words (`कमल`, `वन`, `जल`, `गज`, `पद`, `तारा`, `माला`, `नदी`, `मुनि`, `पूजा`, `देव`, `योग`, `गुरु`, `गीता`, `वेद`, `आसन`, `एक`, `राम`, `माया`, `सेवा`)—resolve to non-empty local `.mp3` files with zero missing entries
+- **THEN** every starter item except isolated `अ` (*a*)—the other 7 vowels (`आ`, `इ`, `ई`, `उ`, `ऊ`, `ए`, `ओ`), 13 consonants (`क`, `ग`, `ज`, `त`, `द`, `न`, `प`, `म`, `य`, `र`, `ल`, `व`, `स`), 7 `क`-series *mātrās* (`का`, `कि`, `की`, `कु`, `कू`, `के`, `को`), and 20 words (`कमल`, `वन`, `जल`, `गज`, `पद`, `तारा`, `माला`, `नदी`, `मुनि`, `पूजा`, `देव`, `योग`, `गुरु`, `गीता`, `वेद`, `आसन`, `एक`, `राम`, `माया`, `सेवा`)—resolves to a non-empty local `.mp3` file
+
+#### Scenario: Isolated short a is an explicit gap
+- **WHEN** the starter audio pack is validated
+- **THEN** isolated `अ` (*a*) has no audio file and a recorded reason, and the short vowel remains present through the example words `कमल` (*kamala*), `वन` (*vana*), `जल` (*jala*), `गज` (*gaja*), and `पद` (*pada*)
 
 #### Scenario: Playing starter clips without external network access
 - **WHEN** a learner plays any clip from the 48-item starter pack while offline after loading the page
@@ -35,7 +39,7 @@ The system SHALL maintain a structured starter audio manifest recording the lock
 
 #### Scenario: Validating starter manifest integrity
 - **WHEN** automated validation inspects the starter audio manifest
-- **THEN** every source declares a verified HTTPS upstream URL, a permissive open license, and App-Store suitability, every starter word includes a plain-English gloss, and every item references an existing bundled `.mp3` file and declared voice source
+- **THEN** every source declares a verified HTTPS upstream URL, a permissive open license, and App-Store suitability, every starter word includes a plain-English gloss, and every item other than the isolated-`अ` gap references an existing bundled `.mp3` file and declared voice source
 
 #### Scenario: Rejecting share-alike or non-App-Store-safe starter sources
 - **WHEN** a starter audio manifest entry marks a source as not App-Store-safe or omits license provenance

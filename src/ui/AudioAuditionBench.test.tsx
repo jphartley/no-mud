@@ -1,9 +1,11 @@
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { clipKey, parseAuditionManifest, type AuditionManifest } from "../engine/auditionManifest";
+import { starterClipKey } from "../engine/starterAudioManifest";
+import { buildStarterFixture } from "../engine/starterFixture";
 import type { AudioPlayer } from "../engine/audioPlayer";
 import { AudioAuditionBench } from "./AudioAuditionBench";
 
@@ -27,7 +29,7 @@ describe("Audio Audition Bench", () => {
     render(<AudioAuditionBench manifest={manifest} player={fakePlayer()} />);
 
     expect(screen.getByText(/silent switch/i)).toBeTruthy();
-    expect(screen.getByText("Apache-2.0")).toBeTruthy();
+    expect(screen.getAllByText("Apache-2.0").length).toBeGreaterThan(0);
     expect(screen.getAllByText(/Safe to bundle in an offline iOS App Store app/).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/opens externally/).length).toBeGreaterThan(0);
 
@@ -57,6 +59,31 @@ describe("Audio Audition Bench", () => {
     fireEvent.click(screen.getByRole("button", { name: `Play ${candidate.name}, ${item.devanagari}` }));
 
     expect(player.play).toHaveBeenCalledWith(clipKey(candidate.id, item.id));
+    expect(await screen.findByText("Tap to sound: 18 ms")).toBeTruthy();
+  });
+
+  it("shows the starter pack and plays it on the same player as the litmus bench", async () => {
+    const starter = buildStarterFixture();
+    const player = fakePlayer();
+    render(<AudioAuditionBench manifest={manifest} starterManifest={starter} player={player} />);
+
+    const pack = screen.getByRole("region", { name: "Starter Audio Pack" });
+    expect(within(pack).getByRole("heading", { name: "Vowels" })).toBeTruthy();
+    expect(within(pack).getByRole("heading", { name: "Consonants" })).toBeTruthy();
+    expect(within(pack).getByRole("heading", { name: "Mātrā (attached vowel mark) syllables" })).toBeTruthy();
+    expect(within(pack).getByRole("heading", { name: "Familiar starter words" })).toBeTruthy();
+    expect(within(pack).getByText(/Isolated short a has no usable clip/)).toBeTruthy();
+    expect(within(pack).getAllByText(/a plain meaning/).length).toBeGreaterThan(0);
+    expect(within(pack).getAllByText("Apache-2.0").length).toBeGreaterThan(0);
+
+    const litmus = manifest.clips.find((clip) => clip.status === "available");
+    const litmusItem = manifest.items.find((entry) => entry.id === litmus?.itemId)!;
+    const litmusVoice = manifest.candidates.find((entry) => entry.id === litmus?.candidateId)!;
+    fireEvent.click(screen.getByRole("button", { name: `Play ${litmusVoice.name}, ${litmusItem.devanagari}` }));
+    fireEvent.click(within(pack).getByRole("button", { name: "Play Vāgdhenu, कमल" }));
+
+    expect(player.play).toHaveBeenNthCalledWith(1, clipKey(litmusVoice.id, litmusItem.id));
+    expect(player.play).toHaveBeenNthCalledWith(2, starterClipKey("kamala"));
     expect(await screen.findByText("Tap to sound: 18 ms")).toBeTruthy();
   });
 });

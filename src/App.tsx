@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useState } from "react";
 import { parseAuditionManifest, type AuditionManifest } from "./engine/auditionManifest";
+import { parseStarterAudioManifest, type StarterAudioManifest } from "./engine/starterAudioManifest";
 import { AudioAuditionBench } from "./ui/AudioAuditionBench";
 import { FontSpecimenLab } from "./ui/FontSpecimenLab";
 import { PaletteSwitcher } from "./ui/PaletteSwitcher";
@@ -11,6 +12,7 @@ export function App() {
   const [tab, setTab] = useState<LabTab>("fonts");
   const [theme, setTheme] = useState<ThemeId>("palm");
   const [manifest, setManifest] = useState<AuditionManifest | null>(null);
+  const [starterManifest, setStarterManifest] = useState<StarterAudioManifest | null>(null);
   const [manifestError, setManifestError] = useState<string | null>(null);
 
   useLayoutEffect(() => {
@@ -31,6 +33,24 @@ export function App() {
         if (!cancelled) {
           setManifestError(error instanceof Error ? error.message : "Could not read the audio manifest.");
         }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch("/audio/starter-manifest.json")
+      .then(async (response) => {
+        if (!response.ok) return null;
+        return parseStarterAudioManifest(await response.json());
+      })
+      .then((data) => {
+        if (!cancelled && data) setStarterManifest(data);
+      })
+      .catch(() => {
+        // The audition bench still works before the starter pack exists.
       });
     return () => {
       cancelled = true;
@@ -60,7 +80,7 @@ export function App() {
         {tab === "fonts" ? (
           <FontSpecimenLab />
         ) : manifest ? (
-          <AudioAuditionBench manifest={manifest} />
+          <AudioAuditionBench manifest={manifest} starterManifest={starterManifest} />
         ) : (
           <p role="status">{manifestError ?? "Loading the audition list from this project…"}</p>
         )}

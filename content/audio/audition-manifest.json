@@ -234,7 +234,16 @@
       "license": "Public domain",
       "appStoreSafe": true,
       "method": "Audited Wikimedia Commons Category:Sanskrit pronunciation and Sanskrit Wiktionary on 2026-11-28. The one match is public-domain File:Sa-ऋ.oga (description: pronunciation of the Sanskrit vowel ऋ), converted from Ogg Vorbis to mono mp3. Other litmus items had no CC BY or CC0 recording.",
-      "notes": "Only ऋ is bundled. It is public domain, so it can ship in an offline iOS app. The file is very short (about 0.2 seconds). The other eleven items stay unavailable on purpose: nearby clips were CC BY-SA (share-alike), or a CC0 recording of कमल that is Hindi, not Sanskrit. indic-parler-tts (Apache-2.0) was the fallback second voice, but the Hugging Face repo is gated and was not downloaded."
+      "notes": "Only ऋ is bundled. It is public domain, so it can ship in an offline iOS app. The file is very short (about 0.2 seconds). The other eleven items stay unavailable on purpose: nearby clips were CC BY-SA (share-alike), or a CC0 recording of कमल that is Hindi, not Sanskrit. indic-parler-tts is a separate candidate on this bench, not a substitute inside this human-recording set."
+    },
+    {
+      "id": "indic-parler",
+      "name": "indic-parler-tts",
+      "sourceUrl": "https://huggingface.co/ai4bharat/indic-parler-tts",
+      "license": "Apache-2.0",
+      "appStoreSafe": true,
+      "method": "Pre-rendered locally with ai4bharat/indic-parler-tts (Apache-2.0). Speaker description: \"Aryan speaks slowly in a clear, calm voice. The recording is very clear audio, studio quality, and very close, with zero background noise.\" Device used for this render: mps. Quiet edges trimmed, then peak-normalized to 0.9, then encoded to mono 44.1 kHz 96 kbps mp3. See scripts/generate_indic_parler_clips.py.",
+      "notes": "Apache-2.0 spoken TTS from AI4Bharat and the Hugging Face audio team. Sanskrit's recommended speaker in the model card is Aryan, so every clip uses that voice. The web app does not call Hugging Face; these clips are static files."
     }
   ],
   "clips": [
@@ -252,6 +261,12 @@
       "file": "audition/wikimedia-human/r.mp3"
     },
     {
+      "itemId": "r",
+      "candidateId": "indic-parler",
+      "status": "available",
+      "file": "audition/indic-parler/r.mp3"
+    },
+    {
       "itemId": "rr",
       "candidateId": "vagdhenu",
       "status": "unavailable",
@@ -262,6 +277,12 @@
       "candidateId": "wikimedia-human",
       "status": "unavailable",
       "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "rr",
+      "candidateId": "indic-parler",
+      "status": "available",
+      "file": "audition/indic-parler/rr.mp3"
     },
     {
       "itemId": "lv",
@@ -276,6 +297,12 @@
       "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
     },
     {
+      "itemId": "lv",
+      "candidateId": "indic-parler",
+      "status": "available",
+      "file": "audition/indic-parler/lv.mp3"
+    },
+    {
       "itemId": "nga",
       "candidateId": "vagdhenu",
       "status": "unavailable",
@@ -286,6 +313,12 @@
       "candidateId": "wikimedia-human",
       "status": "unavailable",
       "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "nga",
+      "candidateId": "indic-parler",
+      "status": "available",
+      "file": "audition/indic-parler/nga.mp3"
     },
     {
       "itemId": "jna",
@@ -301,6 +334,12 @@
       "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
     },
     {
+      "itemId": "jna",
+      "candidateId": "indic-parler",
+      "status": "available",
+      "file": "audition/indic-parler/jna.mp3"
+    },
+    {
       "itemId": "ah",
       "candidateId": "vagdhenu",
       "status": "available",
@@ -314,6 +353,12 @@
       "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
     },
     {
+      "itemId": "ah",
+      "candidateId": "indic-parler",
+      "status": "available",
+      "file": "audition/indic-parler/ah.mp3"
+    },
+    {
       "itemId": "a",
       "candidateId": "vagdhenu",
       "status": "unavailable",
@@ -324,6 +369,12 @@
       "candidateId": "wikimedia-human",
       "status": "unavailable",
       "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "a",
+      "candidateId": "indic-parler",
+      "status": "available",
+      "file": "audition/indic-parler/a.mp3"
     },
     {
       "itemId": "ka",
@@ -339,6 +390,12 @@
       "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
     },
     {
+      "itemId": "ka",
+      "candidateId": "indic-parler",
+      "status": "available",
+      "file": "audition/indic-parler/ka.mp3"
+    },
+    {
       "itemId": "ma",
       "candidateId": "vagdhenu",
       "status": "available",
@@ -352,6 +409,12 @@
       "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
     },
     {
+      "itemId": "ma",
+      "candidateId": "indic-parler",
+      "status": "available",
+      "file": "audition/indic-parler/ma.mp3"
+    },
+    {
       "itemId": "kamala",
       "candidateId": "vagdhenu",
       "status": "available",
@@ -362,6 +425,12 @@
       "candidateId": "wikimedia-human",
       "status": "unavailable",
       "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "kamala",
+      "candidateId": "indic-parler",
+      "status": "available",
+      "file": "audition/indic-parler/kamala.mp3"
     },
     {
       "itemId": "deva",
@@ -377,6 +446,12 @@
       "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
     },
     {
+      "itemId": "deva",
+      "candidateId": "indic-parler",
+      "status": "available",
+      "file": "audition/indic-parler/deva.mp3"
+    },
+    {
       "itemId": "yoga",
       "candidateId": "vagdhenu",
       "status": "available",
@@ -388,6 +463,12 @@
       "candidateId": "wikimedia-human",
       "status": "unavailable",
       "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "yoga",
+      "candidateId": "indic-parler",
+      "status": "available",
+      "file": "audition/indic-parler/yoga.mp3"
     }
   ]
 }

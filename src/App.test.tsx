@@ -3,6 +3,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
+import { buildStarterFixture } from "./engine/starterFixture";
 import { App } from "./App";
 
 const manifest = JSON.parse(
@@ -19,11 +20,12 @@ afterEach(() => {
 
 describe("lab shell", () => {
   it("switches sections and applies the palette to the document", async () => {
+    const starter = buildStarterFixture();
     vi.stubGlobal(
       "fetch",
-      vi.fn(async () => ({
+      vi.fn(async (url: string) => ({
         ok: true,
-        json: async () => manifest,
+        json: async () => (String(url).includes("starter-manifest") ? starter : manifest),
       })),
     );
 
@@ -35,6 +37,7 @@ describe("lab shell", () => {
 
     fireEvent.click(screen.getByRole("button", { name: "Audio Audition Bench" }));
     expect(await screen.findByText(/silent switch/i)).toBeTruthy();
+    expect(await screen.findByRole("region", { name: "Starter Audio Pack" })).toBeTruthy();
     expect(document.documentElement.dataset.theme).toBe("night");
 
     fireEvent.click(screen.getByRole("button", { name: "Crisp Editorial Paper" }));

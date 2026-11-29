@@ -109,7 +109,8 @@ h1 {
 .glossary,
 .card,
 .candidate-card,
-.litmus-item {
+.litmus-item,
+.starter-item {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 2px;
@@ -238,7 +239,8 @@ h1 {
   margin-top: 0.45rem;
 }
 
-.litmus-item header h3 {
+.litmus-item header h3,
+.starter-item header h4 {
   margin: 0;
   font-size: 1.7rem;
 }

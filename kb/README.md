@@ -11,6 +11,7 @@ A curated, source-linked reference for learning Sanskrit, and for building Sansk
 |---|---|---|
 | Start here | [getting-started/learning-path.md](getting-started/learning-path.md) | What do I do first, and in what order? |
 | Script | [script/devanagari.md](script/devanagari.md) | How do I learn Devanagari, including conjuncts? |
+| Starter-voice listen | [script/litmus-ear-check.md](script/litmus-ear-check.md) | What did the 12-item voice audition sound like on 2026-11-29? |
 | Courses | [learning/courses.md](learning/courses.md) | Which free courses exist (text, video, live)? |
 | Books | [learning/books.md](learning/books.md) | Which free or open textbooks, grammars and readers exist? |
 | Apps & SRS | [learning/apps-and-practice.md](learning/apps-and-practice.md) | Is there a Duolingo-style app? Anki decks? |
@@ -35,6 +36,7 @@ A curated, source-linked reference for learning Sanskrit, and for building Sansk
 | File | Status |
 |---|---|
 | script/devanagari.md | ✅ complete |
+| script/litmus-ear-check.md | ✅ 2026-11-29 listen; starter pack accepted as good enough |
 | tools/software-and-nlp.md | ✅ complete |
 | getting-started/learning-path.md | ✅ complete |
 | catalog/resources.json | ✅ 398 entries |

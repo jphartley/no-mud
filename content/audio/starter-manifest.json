@@ -1,0 +1,481 @@
+{
+  "voiceRule": "Vāgdhenu is the single starter voice. This is a placeholder: the 2026-11-29 listen found that none of the auditioned tools is close to good enough, and the voice must be revisited. Isolated अ has no clip; the short a is heard in कमल, वन, जल, गज, and पद. A single saying is used when it is audible. When one saying is silent, the same text is said three times.",
+  "sources": [
+    {
+      "id": "vagdhenu",
+      "name": "Vāgdhenu",
+      "sourceUrl": "https://github.com/prathoshap/vagdhenu",
+      "license": "Apache-2.0",
+      "appStoreSafe": true,
+      "method": "Pre-rendered with the official Apple-silicon MLX backend (prose meter gadya). A single saying is kept when it is audible; otherwise the same Devanagari is said three times. Encoded to mono 44.1 kHz 96 kbps mp3. See scripts/build_starter_audio.py.",
+      "notes": "Apache-2.0 code and weights from Prof. Prathosh (IISc). The vocoder derives from NVIDIA BigVGAN-v2 (MIT); keep that attribution. Placeholder voice from the 2026-11-29 listen: none of the auditioned tools is close to good enough, so this voice must be revisited."
+    }
+  ],
+  "items": [
+    {
+      "id": "a",
+      "devanagari": "अ",
+      "iast": "a",
+      "category": "vowel",
+      "gloss": null,
+      "sourceId": null,
+      "exampleItemIds": [
+        "kamala",
+        "vana",
+        "jala",
+        "gaja",
+        "pada"
+      ],
+      "unavailableReason": "Vāgdhenu rendered isolated अ as silence, including when the letter was said three times. indic-parler-tts rendered it as a long aaaa. The short a is heard in the example words कमल, वन, जल, गज, and पद."
+    },
+    {
+      "id": "aa",
+      "devanagari": "आ",
+      "iast": "ā",
+      "category": "vowel",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "exampleItemIds": [
+        "tara"
+      ],
+      "file": "starter/aa.mp3"
+    },
+    {
+      "id": "i",
+      "devanagari": "इ",
+      "iast": "i",
+      "category": "vowel",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "exampleItemIds": [
+        "muni"
+      ],
+      "file": "starter/i.mp3"
+    },
+    {
+      "id": "ii",
+      "devanagari": "ई",
+      "iast": "ī",
+      "category": "vowel",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "exampleItemIds": [
+        "nadi"
+      ],
+      "file": "starter/ii.mp3"
+    },
+    {
+      "id": "u",
+      "devanagari": "उ",
+      "iast": "u",
+      "category": "vowel",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "exampleItemIds": [
+        "guru"
+      ],
+      "file": "starter/u.mp3"
+    },
+    {
+      "id": "uu",
+      "devanagari": "ऊ",
+      "iast": "ū",
+      "category": "vowel",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "exampleItemIds": [
+        "puja"
+      ],
+      "file": "starter/uu.mp3"
+    },
+    {
+      "id": "e",
+      "devanagari": "ए",
+      "iast": "e",
+      "category": "vowel",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "exampleItemIds": [
+        "deva"
+      ],
+      "file": "starter/e.mp3"
+    },
+    {
+      "id": "o",
+      "devanagari": "ओ",
+      "iast": "o",
+      "category": "vowel",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "exampleItemIds": [
+        "yoga"
+      ],
+      "file": "starter/o.mp3"
+    },
+    {
+      "id": "ka",
+      "devanagari": "क",
+      "iast": "ka",
+      "category": "consonant",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/ka.mp3",
+      "notes": "Same clip accepted in the 2026-11-29 litmus listen."
+    },
+    {
+      "id": "ga",
+      "devanagari": "ग",
+      "iast": "ga",
+      "category": "consonant",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/ga.mp3"
+    },
+    {
+      "id": "ja",
+      "devanagari": "ज",
+      "iast": "ja",
+      "category": "consonant",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/ja.mp3"
+    },
+    {
+      "id": "ta",
+      "devanagari": "त",
+      "iast": "ta",
+      "category": "consonant",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/ta.mp3"
+    },
+    {
+      "id": "da",
+      "devanagari": "द",
+      "iast": "da",
+      "category": "consonant",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/da.mp3"
+    },
+    {
+      "id": "na",
+      "devanagari": "न",
+      "iast": "na",
+      "category": "consonant",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/na.mp3"
+    },
+    {
+      "id": "pa",
+      "devanagari": "प",
+      "iast": "pa",
+      "category": "consonant",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/pa.mp3"
+    },
+    {
+      "id": "ma",
+      "devanagari": "म",
+      "iast": "ma",
+      "category": "consonant",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/ma.mp3",
+      "notes": "Same clip accepted in the 2026-11-29 litmus listen."
+    },
+    {
+      "id": "ya",
+      "devanagari": "य",
+      "iast": "ya",
+      "category": "consonant",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/ya.mp3"
+    },
+    {
+      "id": "ra",
+      "devanagari": "र",
+      "iast": "ra",
+      "category": "consonant",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/ra.mp3"
+    },
+    {
+      "id": "la",
+      "devanagari": "ल",
+      "iast": "la",
+      "category": "consonant",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/la.mp3"
+    },
+    {
+      "id": "va",
+      "devanagari": "व",
+      "iast": "va",
+      "category": "consonant",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/va.mp3"
+    },
+    {
+      "id": "sa",
+      "devanagari": "स",
+      "iast": "sa",
+      "category": "consonant",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/sa.mp3"
+    },
+    {
+      "id": "kaa",
+      "devanagari": "का",
+      "iast": "kā",
+      "category": "matra",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/kaa.mp3"
+    },
+    {
+      "id": "ki",
+      "devanagari": "कि",
+      "iast": "ki",
+      "category": "matra",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/ki.mp3"
+    },
+    {
+      "id": "kii",
+      "devanagari": "की",
+      "iast": "kī",
+      "category": "matra",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/kii.mp3"
+    },
+    {
+      "id": "ku",
+      "devanagari": "कु",
+      "iast": "ku",
+      "category": "matra",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/ku.mp3"
+    },
+    {
+      "id": "kuu",
+      "devanagari": "कू",
+      "iast": "kū",
+      "category": "matra",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/kuu.mp3"
+    },
+    {
+      "id": "ke",
+      "devanagari": "के",
+      "iast": "ke",
+      "category": "matra",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/ke.mp3"
+    },
+    {
+      "id": "ko",
+      "devanagari": "को",
+      "iast": "ko",
+      "category": "matra",
+      "gloss": null,
+      "sourceId": "vagdhenu",
+      "file": "starter/ko.mp3"
+    },
+    {
+      "id": "kamala",
+      "devanagari": "कमल",
+      "iast": "kamala",
+      "category": "word",
+      "gloss": "lotus",
+      "sourceId": "vagdhenu",
+      "file": "starter/kamala.mp3",
+      "notes": "Same clip accepted in the 2026-11-29 litmus listen."
+    },
+    {
+      "id": "vana",
+      "devanagari": "वन",
+      "iast": "vana",
+      "category": "word",
+      "gloss": "forest",
+      "sourceId": "vagdhenu",
+      "file": "starter/vana.mp3"
+    },
+    {
+      "id": "jala",
+      "devanagari": "जल",
+      "iast": "jala",
+      "category": "word",
+      "gloss": "water",
+      "sourceId": "vagdhenu",
+      "file": "starter/jala.mp3"
+    },
+    {
+      "id": "gaja",
+      "devanagari": "गज",
+      "iast": "gaja",
+      "category": "word",
+      "gloss": "elephant",
+      "sourceId": "vagdhenu",
+      "file": "starter/gaja.mp3"
+    },
+    {
+      "id": "pada",
+      "devanagari": "पद",
+      "iast": "pada",
+      "category": "word",
+      "gloss": "step, word",
+      "sourceId": "vagdhenu",
+      "file": "starter/pada.mp3"
+    },
+    {
+      "id": "tara",
+      "devanagari": "तारा",
+      "iast": "tārā",
+      "category": "word",
+      "gloss": "star",
+      "sourceId": "vagdhenu",
+      "file": "starter/tara.mp3"
+    },
+    {
+      "id": "mala",
+      "devanagari": "माला",
+      "iast": "mālā",
+      "category": "word",
+      "gloss": "garland",
+      "sourceId": "vagdhenu",
+      "file": "starter/mala.mp3"
+    },
+    {
+      "id": "nadi",
+      "devanagari": "नदी",
+      "iast": "nadī",
+      "category": "word",
+      "gloss": "river",
+      "sourceId": "vagdhenu",
+      "file": "starter/nadi.mp3"
+    },
+    {
+      "id": "muni",
+      "devanagari": "मुनि",
+      "iast": "muni",
+      "category": "word",
+      "gloss": "sage",
+      "sourceId": "vagdhenu",
+      "file": "starter/muni.mp3"
+    },
+    {
+      "id": "puja",
+      "devanagari": "पूजा",
+      "iast": "pūjā",
+      "category": "word",
+      "gloss": "worship",
+      "sourceId": "vagdhenu",
+      "file": "starter/puja.mp3"
+    },
+    {
+      "id": "deva",
+      "devanagari": "देव",
+      "iast": "deva",
+      "category": "word",
+      "gloss": "god",
+      "sourceId": "vagdhenu",
+      "file": "starter/deva.mp3",
+      "notes": "Same clip accepted in the 2026-11-29 litmus listen."
+    },
+    {
+      "id": "yoga",
+      "devanagari": "योग",
+      "iast": "yoga",
+      "category": "word",
+      "gloss": "union, practice",
+      "sourceId": "vagdhenu",
+      "file": "starter/yoga.mp3",
+      "notes": "Same clip accepted in the 2026-11-29 litmus listen."
+    },
+    {
+      "id": "guru",
+      "devanagari": "गुरु",
+      "iast": "guru",
+      "category": "word",
+      "gloss": "teacher",
+      "sourceId": "vagdhenu",
+      "file": "starter/guru.mp3"
+    },
+    {
+      "id": "gita",
+      "devanagari": "गीता",
+      "iast": "gītā",
+      "category": "word",
+      "gloss": "song",
+      "sourceId": "vagdhenu",
+      "file": "starter/gita.mp3"
+    },
+    {
+      "id": "veda",
+      "devanagari": "वेद",
+      "iast": "veda",
+      "category": "word",
+      "gloss": "the Veda, sacred knowledge",
+      "sourceId": "vagdhenu",
+      "file": "starter/veda.mp3"
+    },
+    {
+      "id": "asana",
+      "devanagari": "आसन",
+      "iast": "āsana",
+      "category": "word",
+      "gloss": "seat, posture",
+      "sourceId": "vagdhenu",
+      "file": "starter/asana.mp3"
+    },
+    {
+      "id": "eka",
+      "devanagari": "एक",
+      "iast": "eka",
+      "category": "word",
+      "gloss": "one",
+      "sourceId": "vagdhenu",
+      "file": "starter/eka.mp3"
+    },
+    {
+      "id": "rama",
+      "devanagari": "राम",
+      "iast": "rāma",
+      "category": "word",
+      "gloss": "Rāma",
+      "sourceId": "vagdhenu",
+      "file": "starter/rama.mp3"
+    },
+    {
+      "id": "maya",
+      "devanagari": "माया",
+      "iast": "māyā",
+      "category": "word",
+      "gloss": "creative power, illusion",
+      "sourceId": "vagdhenu",
+      "file": "starter/maya.mp3"
+    },
+    {
+      "id": "seva",
+      "devanagari": "सेवा",
+      "iast": "sevā",
+      "category": "word",
+      "gloss": "service",
+      "sourceId": "vagdhenu",
+      "file": "starter/seva.mp3"
+    }
+  ]
+}

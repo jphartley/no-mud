@@ -1,0 +1,26 @@
+---
+description: Keep exploration focused on one topic and one decision at a time
+alwaysApply: true
+---
+
+# Explore topic by topic
+
+When exploring ideas, planning slices, or working through design choices (including `openspec-explore`):
+
+- **One topic, one decision per turn.** Cover a single topic and ask at most one focused question before moving on.
+- **No multi-decision dumps.** Do not lay out 3–4 separate design threads, inventories, and questions in the same message.
+- **Keep a short roadmap if helpful.** You may briefly list the upcoming topics in 2–3 bullets so the user sees the sequence, then dive into **only the first topic**.
+- **Wait before advancing.** Finish and confirm the current topic before opening the next one.
+
+## Example
+
+```text
+Bad:
+  Covers audio sourcing, curriculum list, keyboard UX, and PWA caching in one
+  long message, ending with three numbered questions.
+
+Good:
+  "We have two topics to settle for Slice 1: (1) audio voice strategy,
+  (2) offline PWA caching. Let's start with (1)..."
+  -> Presents options for (1) only and asks one clear question.
+```

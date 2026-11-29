@@ -78,7 +78,7 @@ This map is a living plan, not waterfall. Upcoming slices (1–3) are defined in
 | Delivery Slice | Contribution to End State | OpenSpec Change | Dependencies | Risk | Status |
 |---|---|---|---|---|---|
 | **Slice 0: Font Specimen Lab & Audio Strategy Spike** | Retires the typography risk up front (Safari/CoreText, Firefox, Chrome, and iPhone Safari) and records the audio coverage gap: both pipelines stay, and several isolated letters have no clip. | `openspec/changes/archive/2026-11-29-font-and-audio-spike` | None | Low | Done |
-| **Slice 1: Starter Audio & Offline PWA** | Retires the isolated-letter Sanskrit audio risk up front (App-Store-safe offline `.mp3` clips for every starter vowel, *mātrā* [attached vowel mark] syllable, consonant, and ~20 starter words, verified by ear) and adds Service Worker offline caching so the app works with the network off on desktop and iPhone Safari. | `starter-audio-and-offline-pwa` *(not yet created)* | Slice 0 | Low | Next |
+| **Slice 1: Starter Audio** | Retires the isolated-letter Sanskrit audio risk up front: auditions `indic-parler-tts` (Apache-2.0) alongside `Vāgdhenu` on the 12-item litmus bench, locks the winning voice rule by ear, and generates App-Store-safe offline `.mp3` clips for the 48-item starter set (8 vowels, 13 consonants, 7 *mātrā* [attached vowel mark] syllables, and 20 familiar words). | `starter-audio` *(not yet created)* | Slice 0 | Low | Next |
 | **Slice 2: Starter App & Explicit Mini-Lessons** | Delivers the first usable app shell (keeping the Slice 0 lab accessible on a secondary route), decoupled `content/` starter curriculum, explicit mini-lessons for starter vowels, inherent `-a`, *mātrās* (attached vowel marks), and first consonants, and guided decoding of ~20 real Sanskrit words. | `starter-script-lessons` *(not yet created)* | Slice 1 | Low | Planned |
 | **Slice 3: Active Recall, `FSRS` & Light Progression** | Turns the starter lessons into a daily study habit with bidirectional active-recall drills (desktop typing + mobile tap ergonomics), `FSRS` (Free Spaced Repetition Scheduler) via `ts-fsrs`, IndexedDB local persistence, daily new-item caps, and light non-punitive progression. | `active-recall-and-fsrs` *(not yet created)* | Slice 2 | Low | Planned |
 | **Slice 4: Full *Varṇamālā* (Alphabet) & Confusable Pairs** | Completes all 49 base letters organized by mouth position (*sthāna* / *vargas*) with full audio coverage, adds Sanskrit-specific marks (*anusvāra* [nasal dot], *visarga* [breath mark], *virāma* [vowel-killer slash], *avagraha* [elision mark]), targeted interleaving for visual look-alikes, learner skip/input controls, and ~100+ real words. | `full-varnamala-and-confusables` *(not yet created)* | Slice 3 | Low | Planned (flexible) |
@@ -91,9 +91,9 @@ This map is a living plan, not waterfall. Upcoming slices (1–3) are defined in
   1. Built a standalone interactive **Font Specimen Lab** comparing `Tiro Devanagari Sanskrit` (+ `Tiro Devanagari Hindi`), `Shobhika`, `Sahitya`, and `Noto Serif Devanagari` across hero cards, stacked *conjuncts*, confusable pairs, and *Bhagavad Gītā* passages in light and dark palettes.
   2. Verified in Firefox, macOS Safari (CoreText), Chrome, and iPhone Safari; locked `Tiro Devanagari Sanskrit` + `Gentium Plus` + Warm Palm-Leaf Ivory / Calm Night Ink in [`technical-strategy.md`](./technical-strategy.md).
   3. Audited `Vāgdhenu` (Apache-2.0) and open Wikimedia human recordings against a 12-item phonetic litmus set, identifying the isolated-letter silence gap (`अ` *a*, `ॠ` *ṝ*, `ऌ` *ḷ*, `ङ` *ṅa*).
-- **Slice 1 (`starter-audio-and-offline-pwa`) — Next:**
-  1. Select and generate App-Store-safe offline `.mp3` audio covering every symbol and ~20 real words needed for the starter curriculum (solving the isolated-letter silence gap such as `अ` *a*), with manifest provenance and ear-check auditioning.
-  2. Add a `PWA` (Progressive Web App) Service Worker and web app manifest so fonts, manifests, and audio clips cache cleanly and play offline on desktop and iPhone Safari ("Add to Home Screen").
+- **Slice 1 (`starter-audio`) — Next:**
+  1. Generate `indic-parler-tts` (Apache-2.0) clips for Slice 0's 12-item litmus set and add it to the Audio Audition Bench alongside `Vāgdhenu` so both voices can be judged by ear.
+  2. Lock the winning voice rule (single voice or hybrid) and generate App-Store-safe offline `.mp3` clips with manifest provenance for the 48-item starter inventory (8 vowels, 13 consonants, 7 `क`-series *mātrās* [attached vowel marks], and 20 familiar zero-*conjunct* [no fused clusters] Sanskrit words).
 - **Slice 2 (`starter-script-lessons`):**
   1. Real app shell on `/` (keeping the Slice 0 Font/Audio lab tucked behind a secondary route) and the decoupled `content/curriculum/` + `content/texts/` JSON layout.
   2. Curated starter curriculum with explicit mini-lessons (core vowels, inherent `-a`, attached vowel marks [*mātrās*], and starter consonants) unlocking ~20 recognizable, zero-*conjunct* (no fused clusters) Sanskrit words such as *kamala* (lotus), *deva* (god), *veda* (knowledge), *vana* (forest), and *yoga*.
@@ -128,3 +128,12 @@ After each delivery slice is verified and archived into `openspec/specs/`:
 3. **Update the Living Delivery Map** — mark the slice archived, link its archived change path, and add, split, reorder, or refine upcoming slices.
 4. **Re-check risk classification** for the next slice (confirm it remains Low Risk, or escalate to High Risk if data migration/integrity risk emerges).
 5. **Re-check the Expected Outcome** if our understanding of the best learner journey materially shifts.
+
+---
+
+## 9. Deferred Work & Tech Debt (Post-Initial MVP)
+
+Items intentionally deferred while the initial MVP is taking shape, so early slices stay small and fast without architectural lock-in:
+
+- **Service Worker & `PWA` (Progressive Web App) offline caching:** Precache the app shell, bundled fonts, manifests, and `.mp3` audio clips on first visit, add Web App Manifest + iPhone *"Add to Home Screen"* metadata, handle Safari `<audio>` HTTP `206` range requests in the Service Worker, and verify Airplane Mode playback on desktop and iPhone Safari (over HTTPS). Deferred from Slice 1 because all assets already live locally in `content/` with zero runtime network dependencies, making this a clean bolt-on once real lessons and daily drills exist — and Capacitor native packaging bundles local files directly without needing a Service Worker.
+

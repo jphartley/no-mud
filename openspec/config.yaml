@@ -9,6 +9,10 @@ context: |
   - Domain research & learning-science principles: kb/README.md and kb/science/tool-design-brief.md
   - Communication preference: explain Sanskrit terms and non-tech abbreviations
     inline in plain English (in brackets) in all prose and artifacts.
+  - After a clean apply, finish in the same turn: verify, fix easy local issues,
+    archive with a full spec sync, and commit on main. Stop and ask when a task
+    needs the human or the outcome is uncertain. The full rule is in AGENTS.md
+    under "OpenSpec finish".
 
 # Standing rules per OpenSpec artifact (adapted from the Intent & Specification Runbook).
 rules:

@@ -13,6 +13,8 @@ bash scripts/setup_vagdhenu_mlx.sh
 .cache/vagdhenu/.venv/bin/python scripts/generate_vagdhenu_clips.py
 ```
 
+The generator's log stays empty until the process exits. A quiet process can still be rendering on the GPU. New clips show up under `.cache/vagdhenu/litmus-wav` while the log is still blank. Let it exit on its own.
+
 What that does:
 
 1. Clones the Vāgdhenu repo into `.cache/vagdhenu` (gitignored).

@@ -67,3 +67,9 @@ Recorded 2026-11-29 after the Font Specimen Lab and Audio Audition Bench were ch
 - [x] **Secondary comparison font (for Slice 3 traditional-vs.-modern toggle):** `Tiro Devanagari Hindi`
 - [x] **Paper-and-ink palette:** Warm Palm-Leaf Ivory is the default light mode. Calm Night Ink is the dark mode. Crisp Editorial Paper was not chosen.
 - [x] **Sanskrit audio pipeline & asset format:** Both stay, and no single winner is locked. Clips are local `.mp3` files. `Vāgdhenu` (Apache-2.0 chant voice) covers 8 of the 12 litmus items; saying a silent letter once often produced silence, so those clips repeat the same Devanagari three times. `ॠ` (*ṝ*), `ऌ` (*ḷ*), `ङ` (*ṅa*), and `अ` (*a*) stayed silent and were left unavailable rather than replaced. The only human clip is public-domain `ऋ` (*ṛ*).
+
+## 6. Carried into Slice 1
+
+- **Starter audio.** अ (*a*, the short vowel) is taught in Slice 1 and has no clip. `ॠ` (*ṝ*), `ऌ` (*ḷ*), and `ङ` (*ṅa*) are also silent; `ऌ` and `ङ` belong with the full alphabet in Slice 2. The next audio design starts from an App-Store-safe sound for every symbol that lesson teaches. `indic-parler-tts` (Apache-2.0) is still gated on Hugging Face until the terms are accepted and `HF_TOKEN` is set.
+- **Offline playback.** Fonts and the audition manifest are files in `content/`. An `.mp3` that has not been fetched yet still needs the dev server. Slice 1's service worker (the cache that answers later visits with the network off) is what closes that gap.
+- **iPhone check.** Run `npm run dev -- --host` and open the Wi-Fi address on `en0`. A `utun` address is the VPN, and the phone cannot reach it.

@@ -48,9 +48,37 @@ A personal project for learning Sanskrit, and possibly for building tools to hel
   - offline and open data
   - no unreviewed AI-generated content
 
+## Machine notes
+
+- **npm.** `registry.npmjs.org` resets the connection on this machine. Install with `npm install --registry https://registry.npmmirror.com --strict-ssl=false`, then rewrite `package-lock.json` resolved URLs back to `https://registry.npmjs.org/`. Do not commit a `.npmrc` that turns off certificate checks.
+- **Browser audio checks.** `audio.play()` only starts from a real user gesture. A script calling `element.click()` does not count. Firefox needs its own profile (`--no-remote`) when Firefox is already open. Safari's AppleScript JavaScript and System Events clicks stay blocked until those privacy switches are on.
+
 ## Hygiene
 
 - Put downloaded web pages and scratch files in a temp directory, not the project root.
+
+## OpenSpec finish
+
+This is a standing instruction for this repository. After `openspec apply` (or `openspec-apply-change`) it is the choice for what happens next.
+
+When an apply finishes with every task complete, and you are sure the work matches the change, continue in the same turn:
+
+1. Verify, using the `openspec-verify-change` skill.
+2. Fix issues that are easy and local: a failing check with an obvious cause, or a missing test for behavior that is already implemented. Re-run the affected checks.
+3. Archive with a full spec sync, using the `openspec-archive-change` skill. The sync choice is already made: sync, then archive.
+4. Commit on `main`. Follow the git rules below. Do not push.
+
+Stop and ask, and leave the change unarchived and uncommitted, when any of these are true:
+
+- A task is still open because it needs the human (a device check, a review, or a choice only they can make).
+- You are unsure the implementation matches the spec or the design.
+- Verify reports a critical issue that is not an easy local fix.
+- An easy fix fails, grows into new behavior, or would change the spec to fit the code.
+- Spec sync is blocked or validation fails.
+
+Leave warnings that belong to a later slice in the verify report, then continue the finish if nothing above stopped you.
+
+The apply, verify, and archive skills still govern how each step is done. Skip only their prompts that ask whether to verify, sync, archive, or commit.
 
 ## Git workflow
 

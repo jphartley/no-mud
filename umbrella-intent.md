@@ -77,7 +77,7 @@ This map is a living plan, not waterfall. Upcoming slices (0 and 1) are defined 
 
 | Delivery Slice | Contribution to End State | OpenSpec Change | Dependencies | Risk | Status |
 |---|---|---|---|---|---|
-| **Slice 0: Font Specimen Lab & Audio Strategy Spike** | Retires the two highest quality risks up front: proves visual typography beauty (tested in Safari/CoreText for iOS parity and Chrome) and validates an accurate, openly licensed Sanskrit audio pipeline before app UI work begins. | `font-and-audio-spike` | None | Low | Done |
+| **Slice 0: Font Specimen Lab & Audio Strategy Spike** | Retires the typography risk up front (Safari/CoreText, Firefox, Chrome, and iPhone Safari) and records the audio coverage gap: both pipelines stay, and several isolated letters have no clip. | `openspec/changes/archive/2026-11-29-font-and-audio-spike` | None | Low | Done |
 | **Slice 1: Starter Script Trainer (First Usable App)** | Delivers the core offline app shell, explicit mini-lessons for starter vowels, vowel marks (*mātrās*), and first consonants, real Sanskrit audio, `FSRS` (Free Spaced Repetition Scheduler) active-recall loop, light progression, and immediate decoding of ~20 real Sanskrit words. | `starter-script-trainer` *(not yet created)* | Slice 0 | Low | Next |
 | **Slice 2: Full *Varṇamālā* (Alphabet) & Confusable Pairs** | Completes all 49 base letters organized by mouth position (*sthāna* / *vargas*), adds Sanskrit-specific marks (*anusvāra* [nasal dot], *visarga* [breath mark], *virāma* [vowel-killer slash], *avagraha* [elision mark]), targeted interleaving for visual look-alikes, learner skip/input controls, and ~100+ real words. | `full-varnamala-and-confusables` *(not yet created)* | Slice 1 | Low | Planned (flexible) |
 | **Slice 3: Frequency-Ranked *Conjuncts* (Fused Clusters)** | Tackles the main Sanskrit reading bottleneck with explicit cluster-fusion rules, the top ~100–150 Sanskrit *conjuncts* ranked by corpus frequency, confusable-cluster interleaving, and a traditional-vs.-modern font comparison toggle. | `sanskrit-conjuncts-by-frequency` *(not yet created)* | Slice 2 | Low | Planned (flexible) |
@@ -104,7 +104,7 @@ This map is a living plan, not waterfall. Upcoming slices (0 and 1) are defined 
 
 ## 7. Open Questions (Resolved Just-in-Time During Slice Exploration)
 
-1. **Audio sourcing (Slice 0):** Which openly licensed or curated audio pipeline delivers spotless pronunciation for isolated phonemes, syllables, and words?
+1. **Starter-set audio (Slice 1):** Slice 0 kept both voices and did not lock a winner. अ (*a*, the short vowel) is in the starter set and has no clip. How do we get an App-Store-safe Sanskrit sound for every symbol that lesson actually teaches?
 2. **Drill input ergonomics (Slice 1):** How should active recall adapt between desktop typing (e.g., simple ASCII shortcuts like `aa` -> `ā`) and phone tapping?
 3. **Light gamification design (Slice 1):** What specific visual/tactile rewards keep practice fun without drifting into punitive streaks or XP bloat?
 4. **Visual identity (Slice 0/1):** Exact color tokens (warm ink-on-paper light theme + calm dark theme), spacing rhythm, and micro-interactions.

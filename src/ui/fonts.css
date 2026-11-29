@@ -1,0 +1,60 @@
+/* Self-hosted OFL (SIL Open Font License) fonts. woff2 files are converted
+   from the upstream releases; each directory also contains OFL.txt.
+   Tiro Devanagari Sanskrit, Tiro Devanagari Hindi, Sahitya,
+   Noto Serif Devanagari, and Gentium Plus: google/fonts.
+   Shobhika 1.05: https://github.com/Sandhi-IITBombay/Shobhika */
+
+@font-face {
+  font-family: "Tiro Devanagari Sanskrit";
+  src: url("/fonts/tiro-devanagari-sanskrit/TiroDevanagariSanskrit-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tiro Devanagari Hindi";
+  src: url("/fonts/tiro-devanagari-hindi/TiroDevanagariHindi-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Shobhika";
+  src: url("/fonts/shobhika/Shobhika-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Sahitya";
+  src: url("/fonts/sahitya/Sahitya-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Serif Devanagari";
+  src: url("/fonts/noto-serif-devanagari/NotoSerifDevanagari.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gentium Plus";
+  src: url("/fonts/gentium-plus/GentiumPlus-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.face-tiro-sanskrit { font-family: "Tiro Devanagari Sanskrit", serif; }
+.face-shobhika { font-family: "Shobhika", serif; }
+.face-sahitya { font-family: "Sahitya", serif; }
+.face-noto-serif { font-family: "Noto Serif Devanagari", serif; }
+.face-tiro-hindi { font-family: "Tiro Devanagari Hindi", serif; }
+.face-gentium { font-family: "Gentium Plus", "Iowan Old Style", Palatino, serif; }

@@ -1,0 +1,44 @@
+/* Paper-and-ink palettes. Line height and vertical padding stay loose so
+   tall Devanagari vowel marks are not clipped. */
+
+:root {
+  --deva-line-height: 1.8;
+  --deva-pad-block: 0.42em;
+  color-scheme: light;
+  --bg: #f3e4c6;
+  --fg: #2a2118;
+  --accent: #8d3b2c;
+  --muted: #6d5644;
+  --card: #fbf3e2;
+  --line: #ddc7a0;
+}
+
+:root[data-theme="palm"] {
+  color-scheme: light;
+  --bg: #f3e4c6;
+  --fg: #2a2118;
+  --accent: #8d3b2c;
+  --muted: #6d5644;
+  --card: #fbf3e2;
+  --line: #ddc7a0;
+}
+
+:root[data-theme="editorial"] {
+  color-scheme: light;
+  --bg: #f6f4ef;
+  --fg: #1c1c1c;
+  --accent: #1f4d3a;
+  --muted: #5e5a54;
+  --card: #fffcf7;
+  --line: #d9d3c7;
+}
+
+:root[data-theme="night"] {
+  color-scheme: dark;
+  --bg: #141210;
+  --fg: #f4ecdf;
+  --accent: #e2b57a;
+  --muted: #cbbda8;
+  --card: #211d18;
+  --line: #3c342c;
+}

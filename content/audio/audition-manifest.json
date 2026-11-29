@@ -1,0 +1,393 @@
+{
+  "items": [
+    {
+      "id": "r",
+      "devanagari": "ऋ",
+      "iast": "ṛ",
+      "gloss": null,
+      "category": "tricky-phoneme",
+      "listenFor": "This is a vowel, not the Hindi syllable ri. Listen for a short syllabic r, close to the r in American English \"pretty\" or \"butter\", with no clear i or u after it.",
+      "teacherRefs": [
+        {
+          "label": "learnsanskrit.org — vowels",
+          "url": "https://www.learnsanskrit.org/guide/sounds/vowels/"
+        },
+        {
+          "label": "Tattvam — Varnamala series",
+          "url": "https://www.youtube.com/playlist?list=PLFLFOfuyaIHvExkYbtlMM_mS1m5yRZtO2"
+        }
+      ]
+    },
+    {
+      "id": "rr",
+      "devanagari": "ॠ",
+      "iast": "ṝ",
+      "gloss": null,
+      "category": "tricky-phoneme",
+      "listenFor": "The same syllabic r as ऋ, held longer. It should not turn into ree or ri.",
+      "teacherRefs": [
+        {
+          "label": "learnsanskrit.org — vowels",
+          "url": "https://www.learnsanskrit.org/guide/sounds/vowels/"
+        },
+        {
+          "label": "Tattvam — Varnamala series",
+          "url": "https://www.youtube.com/playlist?list=PLFLFOfuyaIHvExkYbtlMM_mS1m5yRZtO2"
+        }
+      ]
+    },
+    {
+      "id": "lv",
+      "devanagari": "ऌ",
+      "iast": "ḷ",
+      "gloss": null,
+      "category": "tricky-phoneme",
+      "listenFor": "A rare vowel: a syllabic l, an l that stands as the vowel itself. It should not become li or lri. Very few Sanskrit words use it.",
+      "teacherRefs": [
+        {
+          "label": "learnsanskrit.org — vowels",
+          "url": "https://www.learnsanskrit.org/guide/sounds/vowels/"
+        },
+        {
+          "label": "Tattvam — Varnamala series",
+          "url": "https://www.youtube.com/playlist?list=PLFLFOfuyaIHvExkYbtlMM_mS1m5yRZtO2"
+        }
+      ]
+    },
+    {
+      "id": "nga",
+      "devanagari": "ङ",
+      "iast": "ṅa",
+      "gloss": null,
+      "category": "tricky-phoneme",
+      "listenFor": "The velar nasal, the ng sound in \"sing\", followed by a short a. It belongs with k and g, not with the dental n of na.",
+      "teacherRefs": [
+        {
+          "label": "learnsanskrit.org — consonants",
+          "url": "https://www.learnsanskrit.org/guide/sounds/consonants/"
+        },
+        {
+          "label": "Tattvam — Varnamala series",
+          "url": "https://www.youtube.com/playlist?list=PLFLFOfuyaIHvExkYbtlMM_mS1m5yRZtO2"
+        }
+      ]
+    },
+    {
+      "id": "jna",
+      "devanagari": "ज्ञ",
+      "iast": "jña",
+      "gloss": null,
+      "category": "tricky-phoneme",
+      "listenFor": "A palatal cluster, ज plus ञ, said as one unit. A common Hindi habit turns this into gya. Listen for whether you hear that gya, or a palatal jña.",
+      "teacherRefs": [
+        {
+          "label": "learnsanskrit.org — consonants",
+          "url": "https://www.learnsanskrit.org/guide/sounds/consonants/"
+        },
+        {
+          "label": "Tattvam — Varnamala series",
+          "url": "https://www.youtube.com/playlist?list=PLFLFOfuyaIHvExkYbtlMM_mS1m5yRZtO2"
+        }
+      ]
+    },
+    {
+      "id": "ah",
+      "devanagari": "अः",
+      "iast": "aḥ",
+      "gloss": null,
+      "category": "tricky-phoneme",
+      "listenFor": "अ followed by visarga (a soft breath mark). You should hear a short a and then a light puff of air, an echo of that vowel. Not a full ह ha, and not silence.",
+      "teacherRefs": [
+        {
+          "label": "learnsanskrit.org — vowels",
+          "url": "https://www.learnsanskrit.org/guide/sounds/vowels/"
+        },
+        {
+          "label": "learnsanskrit.org — the sound system",
+          "url": "https://www.learnsanskrit.org/guide/sounds/the-sound-system/"
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "devanagari": "अ",
+      "iast": "a",
+      "gloss": null,
+      "category": "baseline-letter",
+      "listenFor": "The short a, like the u in \"but\", cut short. Not the long aa of \"father\".",
+      "teacherRefs": [
+        {
+          "label": "learnsanskrit.org — vowels",
+          "url": "https://www.learnsanskrit.org/guide/sounds/vowels/"
+        },
+        {
+          "label": "Tattvam — Varnamala series",
+          "url": "https://www.youtube.com/playlist?list=PLFLFOfuyaIHvExkYbtlMM_mS1m5yRZtO2"
+        }
+      ]
+    },
+    {
+      "id": "ka",
+      "devanagari": "क",
+      "iast": "ka",
+      "gloss": null,
+      "category": "baseline-letter",
+      "listenFor": "k followed by the short a. You should hear the vowel. Sanskrit क is ka, not a bare k and not kuh.",
+      "teacherRefs": [
+        {
+          "label": "learnsanskrit.org — consonants",
+          "url": "https://www.learnsanskrit.org/guide/sounds/consonants/"
+        },
+        {
+          "label": "Tattvam — Varnamala series",
+          "url": "https://www.youtube.com/playlist?list=PLFLFOfuyaIHvExkYbtlMM_mS1m5yRZtO2"
+        }
+      ]
+    },
+    {
+      "id": "ma",
+      "devanagari": "म",
+      "iast": "ma",
+      "gloss": null,
+      "category": "baseline-letter",
+      "listenFor": "m followed by the short a. A simple baseline: ma, with the vowel audible.",
+      "teacherRefs": [
+        {
+          "label": "learnsanskrit.org — consonants",
+          "url": "https://www.learnsanskrit.org/guide/sounds/consonants/"
+        },
+        {
+          "label": "Tattvam — Varnamala series",
+          "url": "https://www.youtube.com/playlist?list=PLFLFOfuyaIHvExkYbtlMM_mS1m5yRZtO2"
+        }
+      ]
+    },
+    {
+      "id": "kamala",
+      "devanagari": "कमल",
+      "iast": "kamala",
+      "gloss": "lotus",
+      "category": "starter-word",
+      "listenFor": "Three syllables: ka-ma-la. The final a must be pronounced. Hindi often drops it and says kamal. Sanskrit keeps the last a.",
+      "teacherRefs": [
+        {
+          "label": "learnsanskrit.org — the sound system",
+          "url": "https://www.learnsanskrit.org/guide/sounds/the-sound-system/"
+        },
+        {
+          "label": "Tattvam — Varnamala series",
+          "url": "https://www.youtube.com/playlist?list=PLFLFOfuyaIHvExkYbtlMM_mS1m5yRZtO2"
+        }
+      ]
+    },
+    {
+      "id": "deva",
+      "devanagari": "देव",
+      "iast": "deva",
+      "gloss": "god",
+      "category": "starter-word",
+      "listenFor": "Two syllables: de-va. The final a is pronounced. It should not stop at dev.",
+      "teacherRefs": [
+        {
+          "label": "learnsanskrit.org — the sound system",
+          "url": "https://www.learnsanskrit.org/guide/sounds/the-sound-system/"
+        },
+        {
+          "label": "Tattvam — Varnamala series",
+          "url": "https://www.youtube.com/playlist?list=PLFLFOfuyaIHvExkYbtlMM_mS1m5yRZtO2"
+        }
+      ]
+    },
+    {
+      "id": "yoga",
+      "devanagari": "योग",
+      "iast": "yoga",
+      "gloss": "union, practice",
+      "category": "starter-word",
+      "listenFor": "Two syllables: yo-ga. The final a is pronounced. It should not stop at yog.",
+      "teacherRefs": [
+        {
+          "label": "learnsanskrit.org — the sound system",
+          "url": "https://www.learnsanskrit.org/guide/sounds/the-sound-system/"
+        },
+        {
+          "label": "Tattvam — Varnamala series",
+          "url": "https://www.youtube.com/playlist?list=PLFLFOfuyaIHvExkYbtlMM_mS1m5yRZtO2"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "vagdhenu",
+      "name": "Vāgdhenu",
+      "sourceUrl": "https://github.com/prathoshap/vagdhenu",
+      "license": "Apache-2.0",
+      "appStoreSafe": true,
+      "method": "Pre-rendered with the official Apple-silicon MLX backend (prose meter gadya), then encoded to mono mp3. See scripts/generate_vagdhenu_clips.py.",
+      "notes": "Apache-2.0 code and weights from Prof. Prathosh (IISc). The vocoder derives from NVIDIA BigVGAN-v2 (MIT); keep that attribution. The voice is trained on metered chant, so isolated letters may sound sung rather than spoken. That is useful information for this audition, not a hidden substitution."
+    },
+    {
+      "id": "wikimedia-human",
+      "name": "Open human recordings",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sa-%E0%A4%8B.oga",
+      "license": "Public domain",
+      "appStoreSafe": true,
+      "method": "Audited Wikimedia Commons Category:Sanskrit pronunciation and Sanskrit Wiktionary on 2026-11-28. The one match is public-domain File:Sa-ऋ.oga (description: pronunciation of the Sanskrit vowel ऋ), converted from Ogg Vorbis to mono mp3. Other litmus items had no CC BY or CC0 recording.",
+      "notes": "Only ऋ is bundled. It is public domain, so it can ship in an offline iOS app. The file is very short (about 0.2 seconds). The other eleven items stay unavailable on purpose: nearby clips were CC BY-SA (share-alike), or a CC0 recording of कमल that is Hindi, not Sanskrit. indic-parler-tts (Apache-2.0) was the fallback second voice, but the Hugging Face repo is gated and was not downloaded."
+    }
+  ],
+  "clips": [
+    {
+      "itemId": "r",
+      "candidateId": "vagdhenu",
+      "status": "available",
+      "file": "audition/vagdhenu/r.mp3",
+      "notes": "Said three times. Saying it once came out silent, so the clip repeats the same Devanagari."
+    },
+    {
+      "itemId": "r",
+      "candidateId": "wikimedia-human",
+      "status": "available",
+      "file": "audition/wikimedia-human/r.mp3"
+    },
+    {
+      "itemId": "rr",
+      "candidateId": "vagdhenu",
+      "status": "unavailable",
+      "reason": "Vāgdhenu rendered this as silence, both once and said three times. This chant model does not voice the isolated letter. No other voice was substituted."
+    },
+    {
+      "itemId": "rr",
+      "candidateId": "wikimedia-human",
+      "status": "unavailable",
+      "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "lv",
+      "candidateId": "vagdhenu",
+      "status": "unavailable",
+      "reason": "Vāgdhenu rendered this as silence, both once and said three times. This chant model does not voice the isolated letter. No other voice was substituted."
+    },
+    {
+      "itemId": "lv",
+      "candidateId": "wikimedia-human",
+      "status": "unavailable",
+      "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "nga",
+      "candidateId": "vagdhenu",
+      "status": "unavailable",
+      "reason": "Vāgdhenu rendered this as silence, both once and said three times. This chant model does not voice the isolated letter. No other voice was substituted."
+    },
+    {
+      "itemId": "nga",
+      "candidateId": "wikimedia-human",
+      "status": "unavailable",
+      "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "jna",
+      "candidateId": "vagdhenu",
+      "status": "available",
+      "file": "audition/vagdhenu/jna.mp3",
+      "notes": "Said three times. Saying it once came out silent, so the clip repeats the same Devanagari."
+    },
+    {
+      "itemId": "jna",
+      "candidateId": "wikimedia-human",
+      "status": "unavailable",
+      "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "ah",
+      "candidateId": "vagdhenu",
+      "status": "available",
+      "file": "audition/vagdhenu/ah.mp3",
+      "notes": "Said three times. Saying it once came out silent, so the clip repeats the same Devanagari."
+    },
+    {
+      "itemId": "ah",
+      "candidateId": "wikimedia-human",
+      "status": "unavailable",
+      "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "a",
+      "candidateId": "vagdhenu",
+      "status": "unavailable",
+      "reason": "Vāgdhenu rendered this as silence, both once and said three times. This chant model does not voice the isolated letter. No other voice was substituted."
+    },
+    {
+      "itemId": "a",
+      "candidateId": "wikimedia-human",
+      "status": "unavailable",
+      "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "ka",
+      "candidateId": "vagdhenu",
+      "status": "available",
+      "file": "audition/vagdhenu/ka.mp3",
+      "notes": "Said three times. Saying it once came out silent, so the clip repeats the same Devanagari."
+    },
+    {
+      "itemId": "ka",
+      "candidateId": "wikimedia-human",
+      "status": "unavailable",
+      "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "ma",
+      "candidateId": "vagdhenu",
+      "status": "available",
+      "file": "audition/vagdhenu/ma.mp3",
+      "notes": "Said three times. Saying it once came out silent, so the clip repeats the same Devanagari."
+    },
+    {
+      "itemId": "ma",
+      "candidateId": "wikimedia-human",
+      "status": "unavailable",
+      "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "kamala",
+      "candidateId": "vagdhenu",
+      "status": "available",
+      "file": "audition/vagdhenu/kamala.mp3"
+    },
+    {
+      "itemId": "kamala",
+      "candidateId": "wikimedia-human",
+      "status": "unavailable",
+      "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "deva",
+      "candidateId": "vagdhenu",
+      "status": "available",
+      "file": "audition/vagdhenu/deva.mp3",
+      "notes": "Said three times. Saying it once came out silent, so the clip repeats the same Devanagari."
+    },
+    {
+      "itemId": "deva",
+      "candidateId": "wikimedia-human",
+      "status": "unavailable",
+      "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    },
+    {
+      "itemId": "yoga",
+      "candidateId": "vagdhenu",
+      "status": "available",
+      "file": "audition/vagdhenu/yoga.mp3",
+      "notes": "Said three times. Saying it once came out silent, so the clip repeats the same Devanagari."
+    },
+    {
+      "itemId": "yoga",
+      "candidateId": "wikimedia-human",
+      "status": "unavailable",
+      "reason": "No CC BY or CC0 recording of this item was found on Wikimedia Commons (Category:Sanskrit pronunciation) or on Sanskrit Wiktionary (checked 2026-11-28). CC BY-SA files were not bundled, and a CC0 Hindi recording of कमल was rejected because it is Hindi, not Sanskrit."
+    }
+  ]
+}

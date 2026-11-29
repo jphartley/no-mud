@@ -44,8 +44,8 @@ The highest-value, hardest-to-verify assets in this project are the Sanskrit cur
 | **Spaced repetition** | `ts-fsrs` (`open-spaced-repetition`) | MIT | Research-backed `FSRS` (Free Spaced Repetition Scheduler); stores review logs in an FSRS-compatible format for future parameter tuning and export. |
 | **Transliteration** | `sanscript.js` (or `vidyut-lipi` WASM if needed later) | MIT | Converts cleanly between Devanagari, `IAST` (International Alphabet of Sanskrit Transliteration), `ISO 15919` (modern sibling of IAST), `SLP1` (ASCII data encoding), Harvard-Kyoto, and ITRANS so learners can type without special keyboards. |
 | **Local storage** | Browser **IndexedDB** (offline-first) | Web standard | Zero backend, zero accounts, works offline on desktop and iOS Safari; cleanly exportable to `Anki` (open-source flashcard app), CSV, and JSON. |
-| **Fonts** | **TBD in Slice 0** — candidates: `Tiro Devanagari Sanskrit` (+ `Tiro Devanagari Hindi`), `Shobhika`, `Sahitya`, `Noto Serif Devanagari` | SIL OFL (all open) | Self-hosted offline so rendering is identical offline and in iOS Capacitor builds. |
-| **Sanskrit audio** | **TBD in Slice 0** — evaluating open recordings, `Vāgdhenu` (Apache-2.0 Sanskrit speech synthesis), or curated clips | Must be open / clearly licensed | Accuracy on Sanskrit-specific phonemes (`ऋ`, `ऌ`, `ङ`, `ज्ञ`, *visarga* `ः`) is non-negotiable. |
+| **Fonts** | `Tiro Devanagari Sanskrit` for lessons; `Gentium Plus` for `IAST`; `Tiro Devanagari Hindi` for the later traditional-versus-modern comparison | SIL OFL (all open) | Self-hosted offline so rendering is identical offline and in iOS Capacitor builds. Chosen in Slice 0 after Safari, Firefox, Chrome, and iPhone checks. |
+| **Sanskrit audio** | Both pipelines stay. No single winner yet. `Vāgdhenu` (Apache-2.0 Sanskrit speech synthesis) `.mp3` clips, plus the public-domain human recording of `ऋ` | Apache-2.0 and public domain | Accuracy on Sanskrit-specific phonemes (`ऋ`, `ऌ`, `ङ`, `ज्ञ`, *visarga* `ः`) is non-negotiable. Four Vāgdhenu letters stayed silent and were not replaced. |
 
 ---
 
@@ -58,9 +58,12 @@ The highest-value, hardest-to-verify assets in this project are the Sanskrit cur
 
 ---
 
-## 5. Pending Slice 0 Decisions (To Be Recorded Here Upon Completion)
+## 5. Slice 0 Decisions
 
-- [ ] **Primary Devanagari font:** *(TBD after Slice 0 Font Specimen Lab)*
-- [ ] **Latin `IAST` pairing font:** *(TBD after Slice 0 Font Specimen Lab)*
-- [ ] **Secondary comparison font (for Slice 3 traditional-vs.-modern toggle):** *(TBD after Slice 0)*
-- [ ] **Sanskrit audio pipeline & asset format:** *(TBD after Slice 0 Audio Strategy Spike)*
+Recorded 2026-11-29 after the Font Specimen Lab and Audio Audition Bench were checked in Firefox, macOS Safari, Chrome, and iPhone Safari.
+
+- [x] **Primary Devanagari font:** `Tiro Devanagari Sanskrit`
+- [x] **Latin `IAST` pairing font:** `Gentium Plus` (`IAST` is the accented Roman spelling)
+- [x] **Secondary comparison font (for Slice 3 traditional-vs.-modern toggle):** `Tiro Devanagari Hindi`
+- [x] **Paper-and-ink palette:** Warm Palm-Leaf Ivory is the default light mode. Calm Night Ink is the dark mode. Crisp Editorial Paper was not chosen.
+- [x] **Sanskrit audio pipeline & asset format:** Both stay, and no single winner is locked. Clips are local `.mp3` files. `Vāgdhenu` (Apache-2.0 chant voice) covers 8 of the 12 litmus items; saying a silent letter once often produced silence, so those clips repeat the same Devanagari three times. `ॠ` (*ṝ*), `ऌ` (*ḷ*), `ङ` (*ṅa*), and `अ` (*a*) stayed silent and were left unavailable rather than replaced. The only human clip is public-domain `ऋ` (*ṛ*).

@@ -1,0 +1,248 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+body {
+  font-family: "Gentium Plus", "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+button {
+  background: var(--card);
+  color: var(--fg);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+
+button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+a {
+  color: var(--accent);
+}
+
+.lab {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.25rem 1rem 3rem;
+}
+
+.eyebrow {
+  margin: 0;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+h1 {
+  margin: 0.2rem 0 0.4rem;
+  font-size: 2.1rem;
+}
+
+.lede,
+.section-copy,
+.font-note,
+.citation,
+.listen-for,
+.unavailable-reason {
+  margin: 0.35rem 0 0;
+}
+
+.muted,
+.font-note,
+.citation,
+.external-tag,
+.listen-for {
+  color: var(--muted);
+}
+
+.tab-row,
+.palette-row,
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.palette-row {
+  margin-top: 0.9rem;
+}
+
+.panel {
+  margin-top: 1.5rem;
+}
+
+.glossary,
+.card,
+.candidate-card,
+.litmus-item {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 0.9rem 1rem;
+}
+
+.glossary {
+  margin: 1rem 0 0;
+}
+
+.glossary div + div,
+.stack > * + * {
+  margin-top: 0.75rem;
+}
+
+.term {
+  font-style: italic;
+}
+
+.compare {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.8rem;
+}
+
+.compare > * {
+  min-width: 0;
+}
+
+.glyph-row,
+.pair-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.8rem;
+  align-items: flex-end;
+  max-width: 100%;
+}
+
+.hero-glyph,
+.study-glyph,
+.gita-line {
+  display: inline-block;
+  line-height: var(--deva-line-height);
+  padding-block: var(--deva-pad-block);
+  overflow: visible;
+}
+
+.study-glyph,
+.gita-line {
+  font-size: 2.4rem;
+}
+
+.size-label {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.pair {
+  display: flex;
+  gap: 0.45rem;
+  align-items: flex-end;
+  padding: 0.2rem 0.45rem;
+  border: 1px solid var(--line);
+}
+
+.gita-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.iast {
+  font-family: "Gentium Plus", "Iowan Old Style", Palatino, serif;
+  font-size: 1.2rem;
+  line-height: 1.45;
+}
+
+.candidate-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.badge {
+  display: inline-block;
+  border: 1px solid var(--line);
+  padding: 0.05rem 0.4rem;
+  font-size: 0.95rem;
+}
+
+.badge.safe {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.reminder {
+  border-left: 3px solid var(--accent);
+  padding-left: 0.75rem;
+}
+
+.clip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.7rem;
+}
+
+.clip {
+  min-width: 10rem;
+}
+
+.latency {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.teacher-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin-top: 0.45rem;
+}
+
+.litmus-item header h3 {
+  margin: 0;
+  font-size: 1.7rem;
+}
+
+.item-meta {
+  margin: 0.15rem 0 0;
+}

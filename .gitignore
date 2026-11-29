@@ -16,6 +16,9 @@ __pycache__/
 *.py[cod]
 .venv/
 
+# Local model checkouts and other regenerable caches (Slice 0 audio scripts)
+.cache/
+
 # Environment / secrets
 .env
 .env.*

@@ -22,8 +22,8 @@
 
 ## 4. Public GitHub repository
 
-- [ ] 4.1 Commit the publishing files on `main`, create the public repository `jphartley/no-mud`, and push `main`. Verify `gh repo view jphartley/no-mud` reports visibility public and the remote is that repository.
-- [ ] 4.2 Verify `git ls-files` lists neither `.env` files, nor `node_modules/`, `dist/`, `.cache/`, or `graphify-out/`.
+- [x] 4.1 Commit the publishing files on `main`, create the public repository `jphartley/no-mud`, and push `main`. Verify `gh repo view jphartley/no-mud` reports visibility public and the remote is that repository.
+- [x] 4.2 Verify `git ls-files` lists neither `.env` files, nor `node_modules/`, `dist/`, `.cache/`, or `graphify-out/`.
 
 ## 5. Railway and Namecheap
 

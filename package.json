@@ -13,7 +13,7 @@
     "preview": "vite preview --host",
     "start": "node server.mjs",
     "secrets": "gitleaks detect --source . --redact",
-    "prepare": "git config core.hooksPath .githooks",
+    "prepare": "sh scripts/install-git-hooks.sh",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },

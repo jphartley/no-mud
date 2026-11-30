@@ -134,6 +134,7 @@ Before each push, this checkout runs a secret scan. If the scan finds a secret, 
 | **Auto deploy is disabled** | The account is connected, but the switch is off. In Source, click **Enable**. The finished line is **Auto deploys when pushed to GitHub** |
 | A push does not start a deploy | Source does not say **Auto deploys when pushed to GitHub**. Follow section 2. **Update** under **Upstream Repo** publishes the commits GitHub already has, and leaves the switch unchanged |
 | **Invalid GitHub OAuth callback** | The login return page was stale. Close it and sign in again from [railway.com](https://railway.com), then connect GitHub from the account page |
+| `fatal: not in a git directory` during `npm install` | The install tried to set the local git hook. Railway has no `.git` directory. Deploy the latest `main`, where that step is skipped outside a checkout |
 | Deploy failed before `npm start`, or the log never shows a build | In the service settings, set the build command to `npm run build` and the start command to `node server.mjs`, then redeploy |
 | The build uses Node 22 or Node 24 | `engines.node` should be `>=26`. Confirm that line in `package.json`, then redeploy |
 | The generated address does not load | The app is not answering on the detected port. Confirm `PORT` is not set in the service variables |

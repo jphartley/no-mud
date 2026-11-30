@@ -27,7 +27,7 @@
 
 ## 5. Railway and Namecheap
 
-- [ ] 5.1 STOP. Do not click through Railway or Namecheap. The owner follows `docs/railway.md`: create the service from `jphartley/no-mud`, turn on auto-deploy from `main`, generate the temporary address, add `no-mud.ink` on the port Railway detected, and replace the Namecheap parking records with the two records on that screen. Verify from their report that `https://no-mud.ink` shows **No Mud, No Lotus** with a valid certificate, `www.no-mud.ink` is not configured, and `docs/railway.md` still contains no DNS target or verification token.
+- [x] 5.1 STOP. Do not click through Railway or Namecheap. The owner follows `docs/railway.md`: create the service from `jphartley/no-mud`, turn on auto-deploy from `main`, generate the temporary address, add `no-mud.ink` on the port Railway detected, and replace the Namecheap parking records with the two records on that screen. Verify from their report that `https://no-mud.ink` shows **No Mud, No Lotus** with a valid certificate, `www.no-mud.ink` is not configured, and `docs/railway.md` still contains no DNS target or verification token.
 
 ## Workflow follow-up
 

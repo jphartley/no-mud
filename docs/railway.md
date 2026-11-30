@@ -23,7 +23,7 @@ Fill these in from the Railway screen after the first deploy. Do not paste the D
 - Railway project service: `no-mud`, deployed from GitHub `main`.
 - Builder: Railpack. Node 26 from `engines.node` of `>=26`.
 - Public Railway address: the generated address shown under Public Networking.
-- Custom domain: `no-mud.ink`, on the port Railway detected.
+- Custom domain: `no-mud.ink`, port **8080** (the port Railway detected on the first deploy).
 - `www` is not configured. A Railway trial allows one custom domain, and `www` would count as a second one.
 - Namecheap host records are one CNAME (an alias record) on `@` and one TXT (verification text) record on `_railway-verify`. The parking records that were there at purchase have been removed.
 - Auto-deploy is on. The Source settings say **Auto deploys when pushed to GitHub**.

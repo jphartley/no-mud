@@ -1,12 +1,19 @@
 {
-  "name": "sanskrit-lab",
+  "name": "no-mud",
   "private": true,
   "version": "0.0.1",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=26"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host",
+    "start": "node server.mjs",
+    "secrets": "gitleaks detect --source . --redact",
+    "prepare": "git config core.hooksPath .githooks",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },

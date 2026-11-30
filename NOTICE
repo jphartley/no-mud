@@ -1,0 +1,26 @@
+No Mud, No Lotus
+Copyright (c) 2026 Jeremy Hartley
+
+This project is licensed under the Apache License, Version 2.0.
+The license covers the code and documentation written for this project.
+It does not replace the licenses on the bundled fonts and audio.
+
+Fonts
+
+Each family under content/fonts/ keeps the SIL Open Font License in its own OFL.txt.
+Those files are not relicensed.
+
+- content/fonts/gentium-plus/ — Gentium Plus, Copyright (c) 2003-2022 SIL International
+- content/fonts/noto-serif-devanagari/ — Noto Serif Devanagari, Copyright 2022 The Noto Project Authors
+- content/fonts/sahitya/ — Sahitya, Copyright (c) 2015 by Juan Pablo del Peral
+- content/fonts/shobhika/ — Shobhika, Copyright (c) 2016 IIT Bombay
+- content/fonts/tiro-devanagari-hindi/ — Tiro Devanagari Hindi, Copyright 2020 The Indigo Project Authors
+- content/fonts/tiro-devanagari-sanskrit/ — Tiro Devanagari Sanskrit, Copyright 2020 The Indigo Project Authors
+
+Audio
+
+Licenses are recorded per source in the manifests and are not changed by this notice.
+
+- Vāgdhenu clips are Apache-2.0. See content/audio/starter-manifest.json and content/audio/audition-manifest.json. The vocoder derives from NVIDIA BigVGAN-v2 (MIT).
+- indic-parler-tts audition clips are Apache-2.0. See content/audio/audition-manifest.json.
+- The human recording of ऋ (ṛ) is public domain. See the wikimedia-human source in content/audio/audition-manifest.json.

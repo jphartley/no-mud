@@ -90,3 +90,12 @@ Recorded with **No Mud, No Lotus**, the first learner app. Typography and palett
   - `content/curriculum/tracks.json` plus `content/curriculum/lessons/starter-01.json` … `starter-06.json`
 - **Lesson order.** Every word uses only symbols introduced in that lesson or an earlier one. Lesson 1: `अ` (heard in words; no standalone clip), `क म ल व न`, words `कमल` and `वन`. Lesson 2: `ग ज प द`, words `जल गज पद`. Lesson 3: `आ का त र य स`, words `माला तारा राम माया आसन`. Lesson 4: `इ कि ई की`, words `नदी गीता`. Lesson 5: `उ कु ऊ कू`, words `मुनि गुरु पूजा` (`रु` keeps a shape note). Lesson 6: `ए के ओ को`, words `देव वेद सेवा एक योग`.
 - **Progress.** `localStorage` keys `nmnl:v1:theme` (`palm` or `night`) and `nmnl:v1:completedLessons`. The home line counts words from completed lessons, so Lesson 1 reads “2 of 20 starter words unlocked”. Lessons are never locked. IndexedDB and `FSRS` (Free Spaced Repetition Scheduler) stay in Slice 3.
+
+## 8. Public web release
+
+The learner app is published from this repository. Lesson content is unchanged. Setup steps live in [`docs/railway.md`](docs/railway.md).
+
+- **Source.** Public GitHub repository `jphartley/no-mud`, branch `main`.
+- **Site.** `https://no-mud.ink` serves the production build in `dist/`. The knowledge base, OpenSpec files, and scripts stay in git and are not part of that site. `www` is not configured.
+- **Node.** Node 26, the current long-term support release. `engines.node` is `>=26` and `.nvmrc` is `26`.
+- **License.** Apache-2.0 for the code and docs written here, copyright `Copyright (c) 2026 Jeremy Hartley`. Fonts stay under the SIL Open Font License (the license already beside each font). Audio stays under the licenses in the manifests.

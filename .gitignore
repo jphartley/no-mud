@@ -23,5 +23,8 @@ __pycache__/
 .env
 .env.*
 
+# Generated knowledge graph
+graphify-out/
+
 # Internal reference PDF (not part of the Sanskrit repo)
 openspec/Intent & Specification Runbook for Spec Driven Development.pdf

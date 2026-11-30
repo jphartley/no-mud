@@ -1,0 +1,19 @@
+{
+  "id": "starter-04",
+  "title": "Short i and long ī",
+  "completionNote": "Lesson 4 is complete. You can read नदी (nadī, river) and गीता (gītā, song).",
+  "cards": [
+    {
+      "type": "concept",
+      "id": "i-marks",
+      "title": "Short i is written before the letter",
+      "body": "इ is short i, as in \"bit\". ई is long ī, as in \"see\". After a consonant, short i is a mātrā (attached vowel mark) that sits to the left of the letter, but you say it after: कि is ki, not ik. Long ī is a tall stroke on the right: की is kī."
+    },
+    { "type": "symbol", "symbolId": "i" },
+    { "type": "symbol", "symbolId": "ki" },
+    { "type": "symbol", "symbolId": "ii" },
+    { "type": "symbol", "symbolId": "kii" },
+    { "type": "word", "wordId": "nadi" },
+    { "type": "word", "wordId": "gita" }
+  ]
+}

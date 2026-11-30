@@ -1,0 +1,27 @@
+{
+  "id": "starter-01",
+  "title": "Lotus and forest",
+  "completionNote": "Lesson 1 is complete. You can read कमल (kamala, lotus) and वन (vana, forest). The lotus is the first milestone of this path.",
+  "cards": [
+    {
+      "type": "concept",
+      "id": "welcome",
+      "title": "Six short lessons, then real words",
+      "body": "Devanagari is the script Sanskrit is written in. Each lesson teaches a few letters, then asks you to read real words made only from letters you have already met. You can open any lesson in any order."
+    },
+    {
+      "type": "concept",
+      "id": "inherent-a",
+      "title": "A consonant already includes a short a",
+      "body": "क is not a silent k. It is pronounced ka. The short a (अ), like the a in \"about\", is built in. You do not write a separate अ after the consonant. You hear that vowel inside words such as कमल (lotus) and वन (forest)."
+    },
+    { "type": "symbol", "symbolId": "a" },
+    { "type": "symbol", "symbolId": "ka" },
+    { "type": "symbol", "symbolId": "ma" },
+    { "type": "symbol", "symbolId": "la" },
+    { "type": "symbol", "symbolId": "va" },
+    { "type": "symbol", "symbolId": "na" },
+    { "type": "word", "wordId": "kamala" },
+    { "type": "word", "wordId": "vana" }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tracks": [
+    {
+      "id": "starter",
+      "title": "Starter script",
+      "lessons": [
+        {
+          "id": "starter-01",
+          "title": "Lotus and forest",
+          "file": "curriculum/lessons/starter-01.json"
+        },
+        {
+          "id": "starter-02",
+          "title": "Water, elephant, and a step",
+          "file": "curriculum/lessons/starter-02.json"
+        },
+        {
+          "id": "starter-03",
+          "title": "The long ā stroke",
+          "file": "curriculum/lessons/starter-03.json"
+        },
+        {
+          "id": "starter-04",
+          "title": "Short i and long ī",
+          "file": "curriculum/lessons/starter-04.json"
+        },
+        {
+          "id": "starter-05",
+          "title": "Hooks for u and ū",
+          "file": "curriculum/lessons/starter-05.json"
+        },
+        {
+          "id": "starter-06",
+          "title": "The vowels e and o",
+          "file": "curriculum/lessons/starter-06.json"
+        }
+      ]
+    }
+  ]
+}

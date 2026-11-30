@@ -1,0 +1,20 @@
+{
+  "id": "starter-05",
+  "title": "Hooks for u and ū",
+  "completionNote": "Lesson 5 is complete. You can read मुनि (muni, sage), गुरु (guru, teacher), and पूजा (pūjā, worship).",
+  "cards": [
+    {
+      "type": "concept",
+      "id": "u-hooks",
+      "title": "u and ū hang underneath",
+      "body": "उ is short u, as in \"put\". ऊ is long ū, as in \"boot\". After a consonant they become hooks below the letter: कु is ku and कू is kū. On र the short u hook moves to the right side: रु is still ru. It is not a conjunct (a fused cluster of two consonants)."
+    },
+    { "type": "symbol", "symbolId": "u" },
+    { "type": "symbol", "symbolId": "ku" },
+    { "type": "symbol", "symbolId": "uu" },
+    { "type": "symbol", "symbolId": "kuu" },
+    { "type": "word", "wordId": "muni" },
+    { "type": "word", "wordId": "guru" },
+    { "type": "word", "wordId": "puja" }
+  ]
+}

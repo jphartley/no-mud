@@ -79,7 +79,7 @@ This map is a living plan, not waterfall. Upcoming slices (1–3) are defined in
 |---|---|---|---|---|---|
 | **Slice 0: Font Specimen Lab & Audio Strategy Spike** | Retires the typography risk up front (Safari/CoreText, Firefox, Chrome, and iPhone Safari) and records the audio coverage gap: both pipelines stay, and several isolated letters have no clip. | `openspec/changes/archive/2026-11-29-font-and-audio-spike` | None | Low | Done |
 | **Slice 1: Starter Audio** | Auditioned `indic-parler-tts` against `Vāgdhenu`, locked `Vāgdhenu` as a placeholder starter voice, and bundled 47 offline `.mp3` clips. Isolated `अ` (*a*) has no clip. The learner accepted the pack as good enough on 2026-11-29. A better voice is deferred. | `openspec/changes/archive/2026-11-29-starter-audio` | Slice 0 | Low | Done |
-| **Slice 2: Starter App & Explicit Mini-Lessons** | Delivers the first usable app shell (keeping the Slice 0 lab accessible on a secondary route), decoupled `content/` starter curriculum, explicit mini-lessons for starter vowels, inherent `-a`, *mātrās* (attached vowel marks), and first consonants, and guided decoding of ~20 real Sanskrit words. | `starter-script-lessons` *(not yet created)* | Slice 1 | Low | Planned |
+| **Slice 2: Starter App & Explicit Mini-Lessons** | Delivers **No Mud, No Lotus** on `/` (the Slice 0 lab stays on `/lab`), a decoupled `content/` starter curriculum, 6 explicit mini-lessons, and guided decoding of 20 zero-*conjunct* (no fused clusters) words beginning with `कमल` (*kamala*, lotus). | `starter-script-lessons` | Slice 1 | Low | In progress |
 | **Slice 3: Active Recall, `FSRS` & Light Progression** | Turns the starter lessons into a daily study habit with bidirectional active-recall drills (desktop typing + mobile tap ergonomics), `FSRS` (Free Spaced Repetition Scheduler) via `ts-fsrs`, IndexedDB local persistence, daily new-item caps, and light non-punitive progression. | `active-recall-and-fsrs` *(not yet created)* | Slice 2 | Low | Planned |
 | **Slice 4: Full *Varṇamālā* (Alphabet) & Confusable Pairs** | Completes all 49 base letters organized by mouth position (*sthāna* / *vargas*) with full audio coverage, adds Sanskrit-specific marks (*anusvāra* [nasal dot], *visarga* [breath mark], *virāma* [vowel-killer slash], *avagraha* [elision mark]), targeted interleaving for visual look-alikes, learner skip/input controls, and ~100+ real words. | `full-varnamala-and-confusables` *(not yet created)* | Slice 3 | Low | Planned (flexible) |
 | **Slice 5: Frequency-Ranked *Conjuncts* (Fused Clusters)** | Tackles the main Sanskrit reading bottleneck with explicit cluster-fusion rules, the top ~100–150 Sanskrit *conjuncts* ranked by corpus frequency, confusable-cluster interleaving, and a traditional-vs.-modern font comparison toggle. | `sanskrit-conjuncts-by-frequency` *(not yet created)* | Slice 4 | Low | Planned (flexible) |
@@ -94,9 +94,12 @@ This map is a living plan, not waterfall. Upcoming slices (1–3) are defined in
 - **Slice 1 (`starter-audio`) — Done:**
   1. Added `indic-parler-tts` (Apache-2.0) to the 12-item litmus bench and compared it with `Vāgdhenu` by ear.
   2. Locked `Vāgdhenu` as the single placeholder starter voice and bundled 47 App-Store-safe `.mp3` clips (8 vowels with isolated `अ` *a* left as an explicit gap, 13 consonants, 7 `क`-series *mātrās* [attached vowel marks], and 20 familiar words). The learner heard the whole pack and accepted it as good enough for now.
-- **Slice 2 (`starter-script-lessons`):**
-  1. Real app shell on `/` (keeping the Slice 0 Font/Audio lab tucked behind a secondary route) and the decoupled `content/curriculum/` + `content/texts/` JSON layout.
-  2. Curated starter curriculum with explicit mini-lessons (core vowels, inherent `-a`, attached vowel marks [*mātrās*], and starter consonants) unlocking ~20 recognizable, zero-*conjunct* (no fused clusters) Sanskrit words such as *kamala* (lotus), *deva* (god), *veda* (knowledge), *vana* (forest), and *yoga*.
+- **Slice 2 (`starter-script-lessons`) — In progress:**
+  1. **No Mud, No Lotus** opens on `/`. The Font Specimen Lab and Audio Audition Bench stay on `/lab`, full width, with Crisp Editorial Paper available only there.
+  2. Learner screens are a single mobile column. On a desktop browser they sit in a centered `390 × 844` iPhone frame that scales down on short windows. On a phone they are full-bleed, with safe-area padding.
+  3. Light/Dark is Warm Palm-Leaf Ivory / Calm Night Ink, stored locally. Devanagari stays `Tiro Devanagari Sanskrit`; `IAST` (accented Romanized spelling) stays `Gentium Plus`.
+  4. Curriculum files are split: `content/curriculum/symbols.json` (28 symbols), `content/texts/starter-words.json` (20 words with explicit *akṣara* [syllable block] breakdowns), `content/curriculum/tracks.json`, and `content/curriculum/lessons/starter-01.json` through `starter-06.json`. Audio stays in `content/audio/starter-manifest.json`.
+  5. Six short lessons unlock real words using only letters already taught. Lesson 1 is `कमल` (*kamala*, lotus — the lotus milestone) and `वन` (*vana*, forest). Lesson 6 finishes the 20 zero-*conjunct* (no fused clusters) starter words. Lessons are never locked. Completed lesson ids live in `localStorage`. Isolated `अ` (*a*) has no clip; its card plays the example words instead.
 - **Slice 3 (`active-recall-and-fsrs`):**
   1. Bidirectional active-recall drills (visual -> recall/input and audio -> symbol) designed cleanly for both desktop typing and iPhone Safari touch ergonomics.
   2. `FSRS` (Free Spaced Repetition Scheduler) via `ts-fsrs`, offline IndexedDB persistence, daily new-item caps, and light, encouraging progression ("words unlocked").
@@ -112,10 +115,10 @@ This map is a living plan, not waterfall. Upcoming slices (1–3) are defined in
 ## 7. Open Questions (Resolved Just-in-Time During Slice Exploration)
 
 1. **Starter-set audio (Slice 1):** Resolved. `Vāgdhenu` is the placeholder starter voice. Isolated `अ` (*a*) has no clip and is heard inside example words. The other 47 starter items have local `.mp3` files. A better voice is deferred, not blocking.
-2. **Starter curriculum boundary (Slice 2):** Exactly which starter vowels, *mātrās* (attached vowel marks), and consonants belong in Slice 2 so a beginner unlocks ~20 real, zero-*conjunct* (no fused clusters) Sanskrit words quickly without overload?
+2. **Starter curriculum boundary (Slice 2):** Resolved. The starter path is the Slice 1 pack: 8 vowels, 13 consonants, 7 `क`-series *mātrās* (attached vowel marks), and 20 zero-*conjunct* (no fused clusters) words, in the 6-lesson order in [`technical-strategy.md`](./technical-strategy.md). Lesson 1 unlocks `कमल` and `वन`.
 3. **Drill input ergonomics (Slice 3):** How should active recall adapt between desktop typing (e.g., simple ASCII shortcuts like `aa` -> `ā`) and phone tapping?
 4. **Light gamification design (Slice 3):** What specific visual/tactile rewards keep practice fun without drifting into punitive streaks or XP bloat?
-5. **Visual identity (Slice 2):** Spacing rhythm, lesson card layout, and micro-interactions built on the Warm Palm-Leaf Ivory (light) and Calm Night Ink (dark) palettes chosen in Slice 0.
+5. **Visual identity (Slice 2):** Resolved. The learner app is **No Mud, No Lotus**: lotus mark, card-by-card lessons, Warm Palm-Leaf Ivory and Calm Night Ink, and a `390 × 844` desktop iPhone frame. Crisp Editorial Paper stays on `/lab`.
 
 ---
 

@@ -4,6 +4,7 @@ import { App } from "./App";
 import "./ui/fonts.css";
 import "./ui/palettes.css";
 import "./ui/lab.css";
+import "./ui/app.css";
 
 const root = document.getElementById("root");
 if (!root) {

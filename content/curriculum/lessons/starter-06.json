@@ -1,0 +1,22 @@
+{
+  "id": "starter-06",
+  "title": "The vowels e and o",
+  "completionNote": "Lesson 6 is complete. You can read देव (deva, god), वेद (veda, sacred knowledge), सेवा (sevā, service), एक (eka, one), and योग (yoga, union). All 20 starter words are unlocked.",
+  "cards": [
+    {
+      "type": "concept",
+      "id": "e-and-o",
+      "title": "e and o sit above the letter",
+      "body": "ए is e, as in \"they\", held as one pure vowel rather than a glide. ओ is o, as in \"go\", also pure. After a consonant, e is a mātrā (attached vowel mark) above the headline: के is ke. O uses that stroke plus the long-ā stroke: को is ko."
+    },
+    { "type": "symbol", "symbolId": "e" },
+    { "type": "symbol", "symbolId": "ke" },
+    { "type": "symbol", "symbolId": "o" },
+    { "type": "symbol", "symbolId": "ko" },
+    { "type": "word", "wordId": "deva" },
+    { "type": "word", "wordId": "veda" },
+    { "type": "word", "wordId": "seva" },
+    { "type": "word", "wordId": "eka" },
+    { "type": "word", "wordId": "yoga" }
+  ]
+}

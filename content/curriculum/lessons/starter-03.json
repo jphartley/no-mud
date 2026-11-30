@@ -1,0 +1,24 @@
+{
+  "id": "starter-03",
+  "title": "The long ā stroke",
+  "completionNote": "Lesson 3 is complete. You can read माला (mālā, garland), तारा (tārā, star), राम (rāma, Rāma), माया (māyā, creative power), and आसन (āsana, seat).",
+  "cards": [
+    {
+      "type": "concept",
+      "id": "long-a",
+      "title": "Long ā, and the first vowel mark",
+      "body": "आ is the long ā, as in \"father\". It can stand on its own at the start of a word, as in आसन. After a consonant, the same vowel is written as a stroke on the right. That attached mark is a mātrā (a vowel sign that replaces the short a). का is kā: the क shape plus the ā stroke, no longer ka."
+    },
+    { "type": "symbol", "symbolId": "aa" },
+    { "type": "symbol", "symbolId": "kaa" },
+    { "type": "symbol", "symbolId": "ta" },
+    { "type": "symbol", "symbolId": "ra" },
+    { "type": "symbol", "symbolId": "ya" },
+    { "type": "symbol", "symbolId": "sa" },
+    { "type": "word", "wordId": "mala" },
+    { "type": "word", "wordId": "tara" },
+    { "type": "word", "wordId": "rama" },
+    { "type": "word", "wordId": "maya" },
+    { "type": "word", "wordId": "asana" }
+  ]
+}

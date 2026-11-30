@@ -1,0 +1,232 @@
+{
+  "words": [
+    {
+      "id": "kamala",
+      "devanagari": "कमल",
+      "iast": "kamala",
+      "gloss": "lotus",
+      "audioItemId": "kamala",
+      "lotusMilestone": true,
+      "syllables": [
+        { "devanagari": "क", "iast": "ka", "symbolIds": ["ka"] },
+        { "devanagari": "म", "iast": "ma", "symbolIds": ["ma"] },
+        { "devanagari": "ल", "iast": "la", "symbolIds": ["la"] }
+      ]
+    },
+    {
+      "id": "vana",
+      "devanagari": "वन",
+      "iast": "vana",
+      "gloss": "forest",
+      "audioItemId": "vana",
+      "syllables": [
+        { "devanagari": "व", "iast": "va", "symbolIds": ["va"] },
+        { "devanagari": "न", "iast": "na", "symbolIds": ["na"] }
+      ]
+    },
+    {
+      "id": "jala",
+      "devanagari": "जल",
+      "iast": "jala",
+      "gloss": "water",
+      "audioItemId": "jala",
+      "syllables": [
+        { "devanagari": "ज", "iast": "ja", "symbolIds": ["ja"] },
+        { "devanagari": "ल", "iast": "la", "symbolIds": ["la"] }
+      ]
+    },
+    {
+      "id": "gaja",
+      "devanagari": "गज",
+      "iast": "gaja",
+      "gloss": "elephant",
+      "audioItemId": "gaja",
+      "syllables": [
+        { "devanagari": "ग", "iast": "ga", "symbolIds": ["ga"] },
+        { "devanagari": "ज", "iast": "ja", "symbolIds": ["ja"] }
+      ]
+    },
+    {
+      "id": "pada",
+      "devanagari": "पद",
+      "iast": "pada",
+      "gloss": "step, word",
+      "audioItemId": "pada",
+      "syllables": [
+        { "devanagari": "प", "iast": "pa", "symbolIds": ["pa"] },
+        { "devanagari": "द", "iast": "da", "symbolIds": ["da"] }
+      ]
+    },
+    {
+      "id": "mala",
+      "devanagari": "माला",
+      "iast": "mālā",
+      "gloss": "garland",
+      "audioItemId": "mala",
+      "syllables": [
+        { "devanagari": "मा", "iast": "mā", "symbolIds": ["ma", "kaa"] },
+        { "devanagari": "ला", "iast": "lā", "symbolIds": ["la", "kaa"] }
+      ]
+    },
+    {
+      "id": "tara",
+      "devanagari": "तारा",
+      "iast": "tārā",
+      "gloss": "star",
+      "audioItemId": "tara",
+      "syllables": [
+        { "devanagari": "ता", "iast": "tā", "symbolIds": ["ta", "kaa"] },
+        { "devanagari": "रा", "iast": "rā", "symbolIds": ["ra", "kaa"] }
+      ]
+    },
+    {
+      "id": "rama",
+      "devanagari": "राम",
+      "iast": "rāma",
+      "gloss": "Rāma",
+      "audioItemId": "rama",
+      "syllables": [
+        { "devanagari": "रा", "iast": "rā", "symbolIds": ["ra", "kaa"] },
+        { "devanagari": "म", "iast": "ma", "symbolIds": ["ma"] }
+      ]
+    },
+    {
+      "id": "maya",
+      "devanagari": "माया",
+      "iast": "māyā",
+      "gloss": "creative power, illusion",
+      "audioItemId": "maya",
+      "syllables": [
+        { "devanagari": "मा", "iast": "mā", "symbolIds": ["ma", "kaa"] },
+        { "devanagari": "या", "iast": "yā", "symbolIds": ["ya", "kaa"] }
+      ]
+    },
+    {
+      "id": "asana",
+      "devanagari": "आसन",
+      "iast": "āsana",
+      "gloss": "seat, posture",
+      "audioItemId": "asana",
+      "syllables": [
+        { "devanagari": "आ", "iast": "ā", "symbolIds": ["aa"] },
+        { "devanagari": "स", "iast": "sa", "symbolIds": ["sa"] },
+        { "devanagari": "न", "iast": "na", "symbolIds": ["na"] }
+      ]
+    },
+    {
+      "id": "nadi",
+      "devanagari": "नदी",
+      "iast": "nadī",
+      "gloss": "river",
+      "audioItemId": "nadi",
+      "syllables": [
+        { "devanagari": "न", "iast": "na", "symbolIds": ["na"] },
+        { "devanagari": "दी", "iast": "dī", "symbolIds": ["da", "kii"] }
+      ]
+    },
+    {
+      "id": "gita",
+      "devanagari": "गीता",
+      "iast": "gītā",
+      "gloss": "song",
+      "audioItemId": "gita",
+      "syllables": [
+        { "devanagari": "गी", "iast": "gī", "symbolIds": ["ga", "kii"] },
+        { "devanagari": "ता", "iast": "tā", "symbolIds": ["ta", "kaa"] }
+      ]
+    },
+    {
+      "id": "muni",
+      "devanagari": "मुनि",
+      "iast": "muni",
+      "gloss": "sage",
+      "audioItemId": "muni",
+      "syllables": [
+        { "devanagari": "मु", "iast": "mu", "symbolIds": ["ma", "ku"] },
+        { "devanagari": "नि", "iast": "ni", "symbolIds": ["na", "ki"] }
+      ]
+    },
+    {
+      "id": "guru",
+      "devanagari": "गुरु",
+      "iast": "guru",
+      "gloss": "teacher",
+      "audioItemId": "guru",
+      "syllables": [
+        { "devanagari": "गु", "iast": "gu", "symbolIds": ["ga", "ku"] },
+        {
+          "devanagari": "रु",
+          "iast": "ru",
+          "symbolIds": ["ra", "ku"],
+          "tip": "र + ु = रु. The short u hook sits on the right side."
+        }
+      ]
+    },
+    {
+      "id": "puja",
+      "devanagari": "पूजा",
+      "iast": "pūjā",
+      "gloss": "worship",
+      "audioItemId": "puja",
+      "syllables": [
+        { "devanagari": "पू", "iast": "pū", "symbolIds": ["pa", "kuu"] },
+        { "devanagari": "जा", "iast": "jā", "symbolIds": ["ja", "kaa"] }
+      ]
+    },
+    {
+      "id": "deva",
+      "devanagari": "देव",
+      "iast": "deva",
+      "gloss": "god",
+      "audioItemId": "deva",
+      "syllables": [
+        { "devanagari": "दे", "iast": "de", "symbolIds": ["da", "ke"] },
+        { "devanagari": "व", "iast": "va", "symbolIds": ["va"] }
+      ]
+    },
+    {
+      "id": "veda",
+      "devanagari": "वेद",
+      "iast": "veda",
+      "gloss": "the Veda, sacred knowledge",
+      "audioItemId": "veda",
+      "syllables": [
+        { "devanagari": "वे", "iast": "ve", "symbolIds": ["va", "ke"] },
+        { "devanagari": "द", "iast": "da", "symbolIds": ["da"] }
+      ]
+    },
+    {
+      "id": "seva",
+      "devanagari": "सेवा",
+      "iast": "sevā",
+      "gloss": "service",
+      "audioItemId": "seva",
+      "syllables": [
+        { "devanagari": "से", "iast": "se", "symbolIds": ["sa", "ke"] },
+        { "devanagari": "वा", "iast": "vā", "symbolIds": ["va", "kaa"] }
+      ]
+    },
+    {
+      "id": "eka",
+      "devanagari": "एक",
+      "iast": "eka",
+      "gloss": "one",
+      "audioItemId": "eka",
+      "syllables": [
+        { "devanagari": "ए", "iast": "e", "symbolIds": ["e"] },
+        { "devanagari": "क", "iast": "ka", "symbolIds": ["ka"] }
+      ]
+    },
+    {
+      "id": "yoga",
+      "devanagari": "योग",
+      "iast": "yoga",
+      "gloss": "union, practice",
+      "audioItemId": "yoga",
+      "syllables": [
+        { "devanagari": "यो", "iast": "yo", "symbolIds": ["ya", "ko"] },
+        { "devanagari": "ग", "iast": "ga", "symbolIds": ["ga"] }
+      ]
+    }
+  ]
+}

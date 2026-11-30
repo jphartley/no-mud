@@ -1,0 +1,20 @@
+{
+  "id": "starter-02",
+  "title": "Water, elephant, and a step",
+  "completionNote": "Lesson 2 is complete. You can read जल (jala, water), गज (gaja, elephant), and पद (pada, step or word).",
+  "cards": [
+    {
+      "type": "concept",
+      "id": "more-consonants",
+      "title": "Same short a, four new consonants",
+      "body": "ग, ज, प, and द each carry the same built-in short a you met in Lesson 1. द is dental: the tongue touches the teeth, then releases. It is softer than the English d in \"dog\"."
+    },
+    { "type": "symbol", "symbolId": "ga" },
+    { "type": "symbol", "symbolId": "ja" },
+    { "type": "symbol", "symbolId": "pa" },
+    { "type": "symbol", "symbolId": "da" },
+    { "type": "word", "wordId": "jala" },
+    { "type": "word", "wordId": "gaja" },
+    { "type": "word", "wordId": "pada" }
+  ]
+}

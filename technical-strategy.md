@@ -75,4 +75,18 @@ Recorded 2026-11-29 after the learner heard every starter clip and accepted the 
 - **Starter voice.** One voice, `Vāgdhenu` only, prose meter `gadya`, seed 60. If that saying is silent, the same Devanagari is said three times. Seeds 64, 68, and 72 are fallbacks when seed 60 and its triple are still silent. `आ` (*ā*) and `र` (*ra*) needed one of those later seeds. indic-parler-tts is not the starter voice.
 - **What shipped.** 47 mono 44.1 kHz 96 kbps `.mp3` clips under `content/audio/starter/`, about 0.50 MB, plus `content/audio/starter-manifest.json`. Isolated `अ` (*a*) has no file. The short vowel is heard in `कमल`, `वन`, `जल`, `गज`, and `पद`.
 - **Acceptance.** The pack is good enough to build lessons on. It is not good pronunciation. The litmus listen already found that none of the tools is close to good enough, and the full-pack listen found further issues that were not itemized. Replacing the voice is deferred; see the tech-debt list in [`umbrella-intent.md`](umbrella-intent.md).
-- **Still open, and not blocking Slice 2.** `ऌ` (*ḷ*) is rare and belongs much later. Whether that lesson points at a video or uses a clip is undecided. Airplane-mode caching stays deferred with the service worker. For a phone check, run `npm run dev -- --host` and open the Wi-Fi address on `en0`. A `utun` address is the VPN, and the phone cannot reach it.
+- **Still open, and not blocking the starter lessons.** `ऌ` (*ḷ*) is rare and belongs much later. Whether that lesson points at a video or uses a clip is undecided. Airplane-mode caching stays deferred with the service worker. For a phone check, run `npm run dev -- --host` and open the Wi-Fi address on `en0`. A `utun` address is the VPN, and the phone cannot reach it.
+
+## 7. Slice 2 decisions
+
+Recorded with **No Mud, No Lotus**, the first learner app. Typography and palettes stay the Slice 0 locks. Crisp Editorial Paper stays on `/lab` only.
+
+- **Brand.** **No Mud, No Lotus**. The lotus mark is the header, the `कमल` (*kamala*, lotus) milestone, and the lesson-complete card. Later lotus words (`पद्म`, `पङ्कज`) wait for the *conjunct* (fused cluster) slices.
+- **Routes.** `/` is the learner app (`Lessons` and `Reference`). `/lesson/:id` is one card at a time, with the tab bar hidden. `/lab` is the Font Specimen Lab and Audio Audition Bench, unframed, so the font comparison stays full width. Routing is the History API in `src/ui/router.ts`, with no router package.
+- **Frame.** Learner screens are one mobile column (`390px`, fluid up to a real phone). At `>= 520px`, `PhoneFrame` draws a `390 × 844` iPhone bezel and scales it with `Math.min(1, (viewportHeight - 40) / 868)`. Below that, the app is full-bleed `100dvh` with `env(safe-area-inset-*)`.
+- **Content files.** Stable entities and lesson order are separate, and both point at `content/audio/starter-manifest.json` by the same item id:
+  - `content/curriculum/symbols.json` — 28 symbols (8 vowels, 13 consonants, 7 `क`-series *mātrās* [attached vowel marks])
+  - `content/texts/starter-words.json` — 20 words, each with an *akṣara* (syllable block) list
+  - `content/curriculum/tracks.json` plus `content/curriculum/lessons/starter-01.json` … `starter-06.json`
+- **Lesson order.** Every word uses only symbols introduced in that lesson or an earlier one. Lesson 1: `अ` (heard in words; no standalone clip), `क म ल व न`, words `कमल` and `वन`. Lesson 2: `ग ज प द`, words `जल गज पद`. Lesson 3: `आ का त र य स`, words `माला तारा राम माया आसन`. Lesson 4: `इ कि ई की`, words `नदी गीता`. Lesson 5: `उ कु ऊ कू`, words `मुनि गुरु पूजा` (`रु` keeps a shape note). Lesson 6: `ए के ओ को`, words `देव वेद सेवा एक योग`.
+- **Progress.** `localStorage` keys `nmnl:v1:theme` (`palm` or `night`) and `nmnl:v1:completedLessons`. The home line counts words from completed lessons, so Lesson 1 reads “2 of 20 starter words unlocked”. Lessons are never locked. IndexedDB and `FSRS` (Free Spaced Repetition Scheduler) stay in Slice 3.

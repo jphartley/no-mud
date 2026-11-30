@@ -1,0 +1,237 @@
+{
+  "symbols": [
+    {
+      "id": "a",
+      "devanagari": "अ",
+      "iast": "a",
+      "category": "vowel",
+      "soundCue": "Short a, as in \"about\". It is the vowel built into each consonant. Isolated अ has no standalone clip.",
+      "mouthNote": "The mouth is relaxed and slightly open. Listen for this vowel inside कमल and वन.",
+      "audioItemId": "a"
+    },
+    {
+      "id": "aa",
+      "devanagari": "आ",
+      "iast": "ā",
+      "category": "vowel",
+      "soundCue": "Long ā, as in \"father\". It can stand alone, or attach to a consonant as the stroke in का.",
+      "audioItemId": "aa"
+    },
+    {
+      "id": "i",
+      "devanagari": "इ",
+      "iast": "i",
+      "category": "vowel",
+      "soundCue": "Short i, as in \"bit\".",
+      "audioItemId": "i"
+    },
+    {
+      "id": "ii",
+      "devanagari": "ई",
+      "iast": "ī",
+      "category": "vowel",
+      "soundCue": "Long ī, as in \"see\".",
+      "audioItemId": "ii"
+    },
+    {
+      "id": "u",
+      "devanagari": "उ",
+      "iast": "u",
+      "category": "vowel",
+      "soundCue": "Short u, as in \"put\".",
+      "audioItemId": "u"
+    },
+    {
+      "id": "uu",
+      "devanagari": "ऊ",
+      "iast": "ū",
+      "category": "vowel",
+      "soundCue": "Long ū, as in \"boot\".",
+      "audioItemId": "uu"
+    },
+    {
+      "id": "e",
+      "devanagari": "ए",
+      "iast": "e",
+      "category": "vowel",
+      "soundCue": "e, as in \"they\", held as one pure vowel rather than a glide into y.",
+      "audioItemId": "e"
+    },
+    {
+      "id": "o",
+      "devanagari": "ओ",
+      "iast": "o",
+      "category": "vowel",
+      "soundCue": "o, as in \"go\", held as one pure vowel rather than a glide into w.",
+      "audioItemId": "o"
+    },
+    {
+      "id": "ka",
+      "devanagari": "क",
+      "iast": "ka",
+      "category": "consonant",
+      "soundCue": "ka. The k is unaspirated (no extra puff of air), then a short a follows.",
+      "mouthNote": "The back of the tongue touches the soft palate, then releases with a short a.",
+      "audioItemId": "ka"
+    },
+    {
+      "id": "ga",
+      "devanagari": "ग",
+      "iast": "ga",
+      "category": "consonant",
+      "soundCue": "ga, as in \"go\", plus the built-in short a.",
+      "audioItemId": "ga"
+    },
+    {
+      "id": "ja",
+      "devanagari": "ज",
+      "iast": "ja",
+      "category": "consonant",
+      "soundCue": "ja, as in \"jam\", plus the built-in short a.",
+      "audioItemId": "ja"
+    },
+    {
+      "id": "ta",
+      "devanagari": "त",
+      "iast": "ta",
+      "category": "consonant",
+      "soundCue": "ta. A dental t (tongue on the teeth) plus the built-in short a.",
+      "mouthNote": "The tongue touches the upper teeth, then releases with a short a.",
+      "audioItemId": "ta"
+    },
+    {
+      "id": "da",
+      "devanagari": "द",
+      "iast": "da",
+      "category": "consonant",
+      "soundCue": "da. A dental d plus the built-in short a. This is not the English d in \"dog\".",
+      "mouthNote": "The tongue touches the upper teeth, then releases with a short a.",
+      "audioItemId": "da"
+    },
+    {
+      "id": "na",
+      "devanagari": "न",
+      "iast": "na",
+      "category": "consonant",
+      "soundCue": "na. A dental n plus the built-in short a.",
+      "mouthNote": "The tongue touches the upper teeth and the air comes through the nose.",
+      "audioItemId": "na"
+    },
+    {
+      "id": "pa",
+      "devanagari": "प",
+      "iast": "pa",
+      "category": "consonant",
+      "soundCue": "pa. The lips meet and release with a short a, without a big puff of air.",
+      "mouthNote": "The lips close gently, then open into the short a.",
+      "audioItemId": "pa"
+    },
+    {
+      "id": "ma",
+      "devanagari": "म",
+      "iast": "ma",
+      "category": "consonant",
+      "soundCue": "ma, as in \"mud\", plus the built-in short a.",
+      "audioItemId": "ma"
+    },
+    {
+      "id": "ya",
+      "devanagari": "य",
+      "iast": "ya",
+      "category": "consonant",
+      "soundCue": "ya, as in \"yes\", plus the built-in short a.",
+      "audioItemId": "ya"
+    },
+    {
+      "id": "ra",
+      "devanagari": "र",
+      "iast": "ra",
+      "category": "consonant",
+      "soundCue": "ra. A single tongue tap plus the built-in short a.",
+      "mouthNote": "The tongue taps once just behind the teeth, then a short a follows.",
+      "audioItemId": "ra"
+    },
+    {
+      "id": "la",
+      "devanagari": "ल",
+      "iast": "la",
+      "category": "consonant",
+      "soundCue": "la, as in \"luck\", plus the built-in short a.",
+      "audioItemId": "la"
+    },
+    {
+      "id": "va",
+      "devanagari": "व",
+      "iast": "va",
+      "category": "consonant",
+      "soundCue": "va, between English v and w, plus the built-in short a.",
+      "audioItemId": "va"
+    },
+    {
+      "id": "sa",
+      "devanagari": "स",
+      "iast": "sa",
+      "category": "consonant",
+      "soundCue": "sa, as in \"sun\", plus the built-in short a.",
+      "audioItemId": "sa"
+    },
+    {
+      "id": "kaa",
+      "devanagari": "का",
+      "iast": "kā",
+      "category": "matra",
+      "soundCue": "kā. The क consonant with the long-ā stroke. The built-in short a is replaced.",
+      "audioItemId": "kaa"
+    },
+    {
+      "id": "ki",
+      "devanagari": "कि",
+      "iast": "ki",
+      "category": "matra",
+      "soundCue": "ki. Short i after क. The mark is written before the letter, and you say it after.",
+      "mouthNote": "The short-i mark sits to the left of the consonant. Read the consonant first, then i.",
+      "audioItemId": "ki"
+    },
+    {
+      "id": "kii",
+      "devanagari": "की",
+      "iast": "kī",
+      "category": "matra",
+      "soundCue": "kī. Long ī after क, written as a tall stroke on the right.",
+      "audioItemId": "kii"
+    },
+    {
+      "id": "ku",
+      "devanagari": "कु",
+      "iast": "ku",
+      "category": "matra",
+      "soundCue": "ku. Short u after क, written as a hook underneath.",
+      "mouthNote": "The short-u hook hangs under the consonant. On र it moves to the right: रु.",
+      "audioItemId": "ku"
+    },
+    {
+      "id": "kuu",
+      "devanagari": "कू",
+      "iast": "kū",
+      "category": "matra",
+      "soundCue": "kū. Long ū after क, written as a longer hook underneath.",
+      "audioItemId": "kuu"
+    },
+    {
+      "id": "ke",
+      "devanagari": "के",
+      "iast": "ke",
+      "category": "matra",
+      "soundCue": "ke. The vowel e after क, written as a stroke above the headline.",
+      "audioItemId": "ke"
+    },
+    {
+      "id": "ko",
+      "devanagari": "को",
+      "iast": "ko",
+      "category": "matra",
+      "soundCue": "ko. The vowel o after क: the e stroke above, plus the long-ā stroke on the right.",
+      "audioItemId": "ko"
+    }
+  ]
+}
